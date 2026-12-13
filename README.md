@@ -55,7 +55,7 @@ the internal Docker network.
 Contributions are welcome. Please read the [Contributing Guidelines](CONTRIBUTING.md) and the
 [Code of Conduct](CODE_OF_CONDUCT.md) before you start.
 
-Bugs and feature ideas can be submitted as [GitHub Issues](https://github.com/Morja-Pages/WeddingWebsite/issues).
+Bugs and feature ideas can be submitted as [GitHub Issues](https://github.com/MorjaHome/WeddingWebsite/issues).
 
 ## Security
 

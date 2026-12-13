@@ -21,6 +21,6 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
   website, accessibility barrier, ideas)
 
 ### Changed
-* Links point to the repository in the `Morja-Pages` organization
+* Links point to the repository in the `MorjaHome` organization
 
-[Unreleased]: https://github.com/Morja-Pages/WeddingWebsite/commits/develop
+[Unreleased]: https://github.com/MorjaHome/WeddingWebsite/commits/develop

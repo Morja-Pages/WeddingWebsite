@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         This template is used to plan the implementation of requirements of the
-        [specification](https://github.com/Morja-Pages/WeddingWebsite/blob/develop/docs/specification/README.md).
+        [specification](https://github.com/MorjaHome/WeddingWebsite/blob/develop/docs/specification/README.md).
         The requirements are marked with the status line `Status: Planned (#<issue>)` that links this issue.
   - type: input
     id: requirements

@@ -30,7 +30,7 @@ Before contributing, please read the [Code of Conduct](CODE_OF_CONDUCT.md) and m
 ## Bug Reports and Feature Ideas
 
 Questions, ideas, problems and accessibility barriers are reported in the
-[GitHub Discussions](https://github.com/Morja-Pages/WeddingWebsite/discussions), using the form of the matching
+[GitHub Discussions](https://github.com/MorjaHome/WeddingWebsite/discussions), using the form of the matching
 category. Before starting a discussion, please check whether a similar discussion or issue already exists.
 
 - **Problems**: Describe the problem as detailed as possible. Include the steps to reproduce it,
@@ -38,7 +38,7 @@ category. Before starting a discussion, please check whether a similar discussio
 - **Ideas**: Describe what you would like to achieve and why. Context helps to understand your idea
   without many follow-up questions.
 
-[GitHub Issues](https://github.com/Morja-Pages/WeddingWebsite/issues) are created by the maintainers and
+[GitHub Issues](https://github.com/MorjaHome/WeddingWebsite/issues) are created by the maintainers and
 developers of the project for planned work, using the following forms:
 
 - **Requirement implementation**: implementing requirements of the [specification](docs/specification/README.md),
