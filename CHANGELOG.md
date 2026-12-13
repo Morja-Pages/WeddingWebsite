@@ -22,5 +22,6 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 
 ### Changed
 * Links point to the repository in the `MorjaHome` organization
+* Base package `de.morjahome.weddingwebsite`, derived from the domain of the organization
 
 [Unreleased]: https://github.com/MorjaHome/WeddingWebsite/commits/develop
