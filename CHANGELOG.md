@@ -23,4 +23,7 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 ### Changed
 * Links point to the repository in the `MorjaHome` organization
 
+### Removed
+- Code of conduct of this repository, as the code of conduct of the `MorjaHome` organization applies
+
 [Unreleased]: https://github.com/MorjaHome/WeddingWebsite/commits/develop
