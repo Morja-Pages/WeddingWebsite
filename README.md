@@ -53,7 +53,8 @@ the internal Docker network.
 ## Contributing
 
 Contributions are welcome. Please read the [Contributing Guidelines](CONTRIBUTING.md) and the
-[Code of Conduct](CODE_OF_CONDUCT.md) before you start.
+[Code of Conduct](https://github.com/MorjaHome/.github/blob/main/CODE_OF_CONDUCT.md)
+of the `MorjaHome` organization before you start.
 
 Bugs and feature ideas can be submitted as [GitHub Issues](https://github.com/MorjaHome/WeddingWebsite/issues).
 

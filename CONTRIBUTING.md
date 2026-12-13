@@ -3,7 +3,9 @@
 Thank you for your interest in contributing! This project is mainly developed by its maintainer, but
 contributions from others are welcome.
 
-Before contributing, please read the [Code of Conduct](CODE_OF_CONDUCT.md) and make sure you understand it.
+Before contributing, please read the
+[Code of Conduct](https://github.com/MorjaHome/.github/blob/main/CODE_OF_CONDUCT.md) of the `MorjaHome` organization
+and make sure you understand it.
 
 | Table of Contents |
 |:------------------|
@@ -176,7 +178,7 @@ Regenerate and reprint all upload QR codes.
 1. Create a branch following the [branch names](#branch-names) convention.
 2. Make your changes and add an entry to the [Changelog](#changelog) if the change is noticeable for users
    or hosts of the website, or if it changes one of the project documents (e.g. the README,
-   these Contributing Guidelines, the Code of Conduct or the Security Policy).
+   these Contributing Guidelines or the Security Policy).
 3. Open a pull request into the base branch of your branch type (usually `develop`).
    - The **title** follows the [Conventional Commits](#commit-messages) format, as it becomes the commit
      message when the pull request is squashed.
@@ -236,7 +238,7 @@ New entries are always added to the `## [Unreleased]` section. Empty categories 
 Entries of [breaking changes](#breaking-changes) are prefixed with `**BREAKING:**`, e.g.
 `* **BREAKING:** Upload links now use the format /u/{token}`.
 Besides changes of the application, changes of the project documents (e.g. the README, these Contributing
-Guidelines, the Code of Conduct or the Security Policy) are documented as well.
+Guidelines or the Security Policy) are documented as well.
 Architecture decision records (ADRs) and changes of the functional specification do not require a changelog entry.
 
 ---
