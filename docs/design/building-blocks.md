@@ -4,6 +4,15 @@ The application consists of a Spring Boot backend and an Angular frontend, which
 container image → [ADR-0002](../adr/0002-deliver-spring-boot-and-angular-as-single-image.md). This file describes how
 both are divided into building blocks, what each block is responsible for and how the blocks depend on each other.
 
+## Repository Structure
+
+The backend and the frontend are located in separate folders in the root of the repository:
+
+| Folder | Content |
+|--------|---------|
+| `backend/` | Spring Boot application, built with Maven → [ADR-0016](../adr/0016-use-maven-as-build-tool-of-backend.md) |
+| `frontend/` | Angular application |
+
 ## Backend
 
 The base package is `de.morjahome.weddingwebsite`. Packages are organized by feature →
