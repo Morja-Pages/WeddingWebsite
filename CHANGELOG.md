@@ -20,4 +20,7 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 + Templates for pull requests, issues (requirement implementation, bug, task) and discussions (problem with the
   website, accessibility barrier, ideas)
 
-[Unreleased]: https://github.com/MoritzRohleder/WeddingWebsite/commits/develop
+### Changed
+* Links point to the repository in the `Morja-Pages` organization
+
+[Unreleased]: https://github.com/Morja-Pages/WeddingWebsite/commits/develop

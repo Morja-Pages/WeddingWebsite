@@ -27,8 +27,8 @@ Closes #
 - [ ] Decisions with significant alternatives are documented as an [ADR][adr]
 - [ ] The change contains no secrets and no personal data, also not in test data or screenshots
 
-[commits]: https://github.com/MoritzRohleder/WeddingWebsite/blob/develop/CONTRIBUTING.md#commit-messages
-[changelog]: https://github.com/MoritzRohleder/WeddingWebsite/blob/develop/CHANGELOG.md
-[conventions]: https://github.com/MoritzRohleder/WeddingWebsite/blob/develop/docs/conventions/code-conventions.md
-[specification]: https://github.com/MoritzRohleder/WeddingWebsite/blob/develop/docs/specification/README.md
-[adr]: https://github.com/MoritzRohleder/WeddingWebsite/blob/develop/docs/adr/README.md
+[commits]: https://github.com/Morja-Pages/WeddingWebsite/blob/develop/CONTRIBUTING.md#commit-messages
+[changelog]: https://github.com/Morja-Pages/WeddingWebsite/blob/develop/CHANGELOG.md
+[conventions]: https://github.com/Morja-Pages/WeddingWebsite/blob/develop/docs/conventions/code-conventions.md
+[specification]: https://github.com/Morja-Pages/WeddingWebsite/blob/develop/docs/specification/README.md
+[adr]: https://github.com/Morja-Pages/WeddingWebsite/blob/develop/docs/adr/README.md
