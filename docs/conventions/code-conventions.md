@@ -84,7 +84,7 @@ IDE as you like, the tools ensure a consistent format in the repository.
   2. `org.*`
   3. `com.*`
   4. all other imports
-  5. imports of this project (`io.github.moritzrohleder.*`)
+  5. imports of this project (`de.morjahome.*`)
   6. static imports
 - The order is configured for IntelliJ IDEA in the [`.editorconfig`](../../.editorconfig) and checked by Spotless
   with the same order.
@@ -129,7 +129,7 @@ contain a license header.
 
 | Element | Convention | Example |
 |---------|------------|---------|
-| Packages | lowercase | `io.github.moritzrohleder.weddingwebsite.rsvp` |
+| Packages | lowercase | `de.morjahome.weddingwebsite.rsvp` |
 | Classes, interfaces, records, enums | `PascalCase`, nouns | `RsvpService`, `FaqEntry` |
 | Methods | `camelCase`, verbs | `submitResponse()` |
 | Fields, parameters, local variables (also if `final`) | `camelCase` | `guestCount` |
@@ -196,7 +196,7 @@ If JavaDoc is written
 
 ### Structure
 
-- The base package is `io.github.moritzrohleder.weddingwebsite`.
+- The base package is `de.morjahome.weddingwebsite`.
 - Packages are organized **by feature**, complemented by `common` for shared building blocks and `config` for the
   configuration.
 - A feature package contains its `…Controller`, `…Service`, `…Repository`, entities and a `dto` subpackage.

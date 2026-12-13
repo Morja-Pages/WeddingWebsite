@@ -6,7 +6,7 @@ both are divided into building blocks, what each block is responsible for and ho
 
 ## Backend
 
-The base package is `io.github.moritzrohleder.weddingwebsite`. Packages are organized by feature →
+The base package is `de.morjahome.weddingwebsite`. Packages are organized by feature →
 [Code Conventions](../conventions/code-conventions.md#backend-java--spring-boot) (Backend).
 
 ### Feature Packages

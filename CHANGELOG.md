@@ -20,4 +20,7 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 + Templates for pull requests, issues (requirement implementation, bug, task) and discussions (problem with the
   website, accessibility barrier, ideas)
 
+### Changed
+* Base package `de.morjahome.weddingwebsite`, derived from the domain of the organization
+
 [Unreleased]: https://github.com/MoritzRohleder/WeddingWebsite/commits/develop
