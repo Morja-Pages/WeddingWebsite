@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         This template is used by the maintainers and developers for confirmed bugs. Problems are reported in the
-        [discussions](https://github.com/MoritzRohleder/WeddingWebsite/discussions/categories/problem-with-the-website)
+        [discussions](https://github.com/MorjaHome/WeddingWebsite/discussions/categories/problem-with-the-website)
         first.
   - type: input
     id: discussion

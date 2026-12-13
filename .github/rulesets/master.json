@@ -3,7 +3,7 @@
   "name": "master",
   "target": "branch",
   "source_type": "Repository",
-  "source": "MoritzRohleder/WeddingWebsite",
+  "source": "MorjaHome/WeddingWebsite",
   "enforcement": "active",
   "conditions": {
     "ref_name": {

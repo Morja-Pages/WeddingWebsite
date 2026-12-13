@@ -15,7 +15,7 @@ Only the latest release receives security fixes.
 > Please do **not** report security vulnerabilities through public GitHub issues, pull requests or comments.
 
 Report vulnerabilities privately using GitHub's
-[private vulnerability reporting](https://github.com/MoritzRohleder/WeddingWebsite/security/advisories/new).
+[private vulnerability reporting](https://github.com/MorjaHome/WeddingWebsite/security/advisories/new).
 
 Users of the website who do not use GitHub can report security problems through the contact form on the
 website.
