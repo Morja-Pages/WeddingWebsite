@@ -3,8 +3,8 @@ body:
     attributes:
       value: |
         Thank you for sharing your idea. Please check whether it is already listed as extension potential in the
-        [specification](https://github.com/MoritzRohleder/WeddingWebsite/blob/develop/docs/specification/general-principles.md#extension-potential)
-        or whether an [issue](https://github.com/MoritzRohleder/WeddingWebsite/issues) already exists.
+        [specification](https://github.com/MorjaHome/WeddingWebsite/blob/develop/docs/specification/general-principles.md#extension-potential)
+        or whether an [issue](https://github.com/MorjaHome/WeddingWebsite/issues) already exists.
 
         **Discussions are public.** We recommend not to share personal data. If you share personal data anyway, you do
         so on your own responsibility: it is visible to everyone, it is not protected in any way and the maintainers are
