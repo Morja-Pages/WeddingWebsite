@@ -6,3 +6,8 @@ with the code conventions. Do not add rules here that apply to all agents; add t
 @../AGENTS.md
 
 @../docs/conventions/code-conventions.md
+
+## Pull Requests
+
+After opening a pull request, subscribe to its activity so that reviews, comments and CI results are delivered into
+the session.
