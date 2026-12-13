@@ -45,7 +45,8 @@ are not relevant for a project of this size.
 - Good, because every contributor and the CI use the same version of Maven through the wrapper.
 - Bad, because custom build steps require a plugin.
 - Bad, because the `pom.xml` is more verbose than a Gradle build script.
-- Bad, because builds are slower than with Gradle, which supports incremental builds and a build cache.
+- Bad, because builds are usually slower than with Gradle, which supports incremental builds and has a built-in build
+  cache.
 
 ### Confirmation
 
@@ -62,7 +63,8 @@ The build is described declaratively in a `pom.xml` and runs through a fixed lif
 - Good, because the declarative build is easy to read.
 - Good, because plugins for all tasks of the build are available.
 - Bad, because custom build steps require a plugin.
-- Bad, because the build has no build cache and is slower than with Gradle.
+- Bad, because a build cache is not built in and is only available through the Maven Build Cache Extension, so builds
+  are usually slower than with Gradle.
 
 ### Gradle with the Groovy DSL
 
