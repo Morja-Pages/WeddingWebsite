@@ -10,22 +10,35 @@
 	</parent>
 	<groupId>de.morjahome</groupId>
 	<artifactId>weddingwebsite</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
-	<url/>
+	<version>0.1.0-SNAPSHOT</version>
+	<name>WeddingWebsite</name>
+	<description>Wedding website project</description>
+	<url>https://github.com/morjahome/WeddingWebsite</url>
+  <inceptionYear>2026</inceptionYear>
+  <organization>
+    <name>MorjaHome</name>
+    <url>https://github.com/morjahome</url>
+  </organization>
 	<licenses>
-		<license/>
+    <license>
+      <name>GPL-3.0-or-later</name>
+      <url>https://www.gnu.org/licenses/gpl-3.0.html</url>
+		</license>
 	</licenses>
 	<developers>
 		<developer/>
 	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
+    <connection>scm:git:https://github.com/MorjaHome/WeddingWebsite.git</connection>
+    <developerConnection>scm:git:https://github.com/MorjaHome/WeddingWebsite.git</developerConnection>
+    <tag/>
+    <url>https://github.com/MorjaHome/WeddingWebsite</url>
+  </scm>
+  <issueManagement>
+    <system>GitHub</system>
+    <url>https://github.com/morjahome/WeddingWebsite/issues</url>
+  </issueManagement>
+
 	<properties>
 		<java.version>25</java.version>
 	</properties>
