@@ -69,7 +69,7 @@ We use a branching model based on [Git Flow](https://nvie.com/posts/a-successful
 | `feature/*` | New features | `develop` | `develop` |
 | `bugfix/*` | Fixes for bugs that are not yet released | `develop` | `develop` |
 | `docs/*` | Documentation changes | `develop` | `develop` |
-| `chore/*` | Other changes that do not modify src or test files | `develop` | `develop` |
+| `chore/*` | Other maintenance tasks| `develop` | `develop` |
 | `release/*` | Preparation of a release | `develop` | `master` **and** `develop` |
 | `hotfix/*` | Urgent fixes for a released version | `master` | `master` **and** `develop` |
 
