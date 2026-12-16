@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Eclipse formatter profile for the Java sources of the backend, used by Spotless (see backend/pom.xml).
+
+  Settings that are not listed here use the defaults that Spotless passes to the Eclipse formatter in the version
+  pinned in backend/pom.xml. This profile only contains the deviations from these defaults that are required by the
+  code conventions (docs/conventions/code-conventions.md#formatting) or that keep the formatting close to the default
+  code style of IntelliJ IDEA.
+
+  When the version is changed, run ./mvnw spotless:apply and review the diff of the formatted code.
+-->
+<profiles version="23">
+  <profile kind="CodeFormatterProfile" name="WeddingWebsite" version="23">
+    <!-- Indentation with spaces only, no tab characters -->
+    <setting id="org.eclipse.jdt.core.formatter.tabulation.char" value="space"/>
+
+    <!-- Line length of 120 characters also for comments, counted from the start of the line -->
+    <setting id="org.eclipse.jdt.core.formatter.comment.line_length" value="120"/>
+    <setting id="org.eclipse.jdt.core.formatter.comment.count_line_length_from_starting_position" value="false"/>
+
+    <!-- Wrap enum constants that exceed the line length -->
+    <setting id="org.eclipse.jdt.core.formatter.alignment_for_enum_constants" value="16"/>
+
+    <!-- One blank line between package, imports, types and members -->
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_after_package" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_before_imports" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_after_imports" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_between_type_declarations" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_before_member_type" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_before_method" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_before_abstract_method" value="1"/>
+    <setting id="org.eclipse.jdt.core.formatter.blank_lines_before_new_chunk" value="1"/>
+
+    <!-- No space before the colon of case, default and labels (case 1: instead of case 1 :) -->
+    <setting id="org.eclipse.jdt.core.formatter.insert_space_before_colon_in_case" value="do not insert"/>
+    <setting id="org.eclipse.jdt.core.formatter.insert_space_before_colon_in_default" value="do not insert"/>
+    <setting id="org.eclipse.jdt.core.formatter.insert_space_before_colon_in_labeled_statement" value="do not insert"/>
+
+    <!-- JavaDoc tags: description on the same line as the parameter name, no additional indentation -->
+    <setting id="org.eclipse.jdt.core.formatter.comment.insert_new_line_for_parameter" value="do not insert"/>
+    <setting id="org.eclipse.jdt.core.formatter.comment.indent_root_tags" value="false"/>
+    <setting id="org.eclipse.jdt.core.formatter.comment.indent_parameter_description" value="false"/>
+  </profile>
+</profiles>

@@ -47,10 +47,14 @@ IDE as you like, the tools ensure a consistent format in the repository.
 
 | Files | Tool | Configuration |
 |-------|------|---------------|
-| Java | [Spotless](https://github.com/diffplug/spotless) with the Eclipse formatter | `config/formatter/eclipse-java.xml` |
+| Java | [Spotless](https://github.com/diffplug/spotless) with the Eclipse formatter | [`backend/config/formatter/eclipse-java.xml`](../../backend/config/formatter/eclipse-java.xml) |
 | TypeScript, HTML, SCSS, JSON, YAML, Markdown | [Prettier](https://prettier.io/) | Prettier configuration of the frontend |
 | TypeScript (code quality) | [ESLint](https://eslint.org/) with `angular-eslint` | ESLint configuration of the frontend |
 | All files (IDE settings) | [EditorConfig](https://editorconfig.org/) | [`.editorconfig`](../../.editorconfig) |
+
+The Eclipse formatter is used in the version pinned in [`backend/pom.xml`](../../backend/pom.xml). Its configuration
+only contains the deviations from the defaults that Spotless uses. When the version is changed, `./mvnw spotless:apply`
+is run and the diff of the formatted code is reviewed.
 
 ### Enforcement
 
