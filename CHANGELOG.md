@@ -22,6 +22,7 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 + Git ignore rules for IDE, operating system and local environment files
 + Backend skeleton with Spring Boot 4.2 and Java 25, built with the Maven Wrapper
 + PostgreSQL 18 for local development via Docker Compose and for integration tests via Testcontainers
++ Formatting, import order and license headers of the Java sources are checked by Spotless during the Maven build
 
 ### Changed
 * Links point to the repository in the `MorjaHome` organization
