@@ -120,6 +120,7 @@ Commit messages follow the [Conventional Commits](https://www.conventionalcommit
 | `feat` | A new feature |
 | `fix` | A bug fix |
 | `docs` | Documentation only |
+| `style` | Formatting only, without changing the behavior (e.g. whitespace, line breaks, comments) |
 | `refactor` | Code changes that neither fix a bug nor add a feature |
 | `test` | Adding or changing tests |
 | `build` | Build system or dependencies |
