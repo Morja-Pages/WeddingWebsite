@@ -449,9 +449,6 @@ cases that cannot reasonably be tested automatically are excluded. The exception
 The test coverage is measured and shown in every pull request. It is a target, not a requirement that blocks a
 merge.
 
-> [!NOTE]
-> The coverage measurement is set up together with the CI pipeline (release `v0.1.0`).
-
 | Area | Target (line coverage) |
 |------|------------------------|
 | Backend | 80 % |
