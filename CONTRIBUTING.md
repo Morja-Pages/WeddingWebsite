@@ -229,7 +229,7 @@ The individual commit messages are kept in the body of the squashed commit.
 
 ## Changelog
 
-All notable changes are documented in the [Changelog](CHANGELOG.md). It is based on
+All notable changes to the last released version are documented in the [Changelog](CHANGELOG.md). It is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and extended by a fixed list marker per category,
 so the type of each entry is also visible in the raw file:
 
