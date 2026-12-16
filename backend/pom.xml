@@ -154,6 +154,8 @@
         <artifactId>spotless-maven-plugin</artifactId>
         <version>3.12.0</version>
         <configuration>
+          <encoding>UTF-8</encoding>
+          <lineEndings>UNIX</lineEndings>
           <java>
             <eclipse>
               <file>${project.basedir}/config/formatter/eclipse-java.xml</file>
@@ -161,6 +163,7 @@
             <importOrder>
               <order>java|javax|jakarta,org,com,,de.morjahome,\#</order>
             </importOrder>
+            <forbidWildcardImports/>
             <removeUnusedImports/>
             <licenseHeader>
               <file>${project.basedir}/config/license-header.txt</file>
