@@ -1,0 +1,16 @@
+# Files that are ignored in the whole repository
+# Build output is ignored in the .gitignore of backend/ and frontend/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
+!.env.example

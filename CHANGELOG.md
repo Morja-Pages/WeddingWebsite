@@ -19,10 +19,14 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 + Exported repository rulesets for `develop`, `master` and release tags
 + Templates for pull requests, issues (requirement implementation, bug, task) and discussions (problem with the
   website, accessibility barrier, ideas)
++ Git ignore rules for IDE, operating system and local environment files
++ Backend skeleton with Spring Boot 4.2 and Java 25, built with the Maven Wrapper
++ PostgreSQL 18 for local development via Docker Compose and for integration tests via Testcontainers
 
 ### Changed
 * Links point to the repository in the `MorjaHome` organization
 * Base package `de.morjahome.weddingwebsite`, derived from the domain of the organization
+* Contributing guidelines allow `chore/*` branches and branches without an issue
 
 ### Removed
 - Code of conduct of this repository, as the code of conduct of the `MorjaHome` organization applies

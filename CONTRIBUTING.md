@@ -69,10 +69,11 @@ We use a branching model based on [Git Flow](https://nvie.com/posts/a-successful
 | `feature/*` | New features | `develop` | `develop` |
 | `bugfix/*` | Fixes for bugs that are not yet released | `develop` | `develop` |
 | `docs/*` | Documentation changes | `develop` | `develop` |
+| `chore/*` | Other maintenance tasks | `develop` | `develop` |
 | `release/*` | Preparation of a release | `develop` | `master` **and** `develop` |
 | `hotfix/*` | Urgent fixes for a released version | `master` | `master` **and** `develop` |
 
-In most cases you will only work with `feature/*`, `bugfix/*` or `docs/*` branches.
+In most cases you will only work with `feature/*`, `bugfix/*`, `docs/*` or `chore/*` branches.
 
 ### Branch Names
 
@@ -81,7 +82,12 @@ Branches are named after the issue they belong to, in lowercase with hyphens:
 - `feature/<issue-number>-<short-name>`, e.g. `feature/12-configurable-rsvp-questions`
 - `bugfix/<issue-number>-<short-name>`
 - `docs/<issue-number>-<short-name>`
+- `chore/<issue-number>-<short-name>`
 - `hotfix/<issue-number>-<short-name>`
+
+If no issue exists for the branch, the issue number is optional.
+
+Release branches are named after the version they prepare, in lowercase with hyphens:
 - `release/<version>`, e.g. `release/1.0.0`
 
 Branches created by AI agents follow their own convention, see [AI Agents](#ai-agents).
