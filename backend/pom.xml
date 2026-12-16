@@ -158,6 +158,7 @@
           <lineEndings>UNIX</lineEndings>
           <java>
             <eclipse>
+              <version>4.41</version>
               <file>${project.basedir}/config/formatter/eclipse-java.xml</file>
             </eclipse>
             <importOrder>
