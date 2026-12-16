@@ -166,6 +166,7 @@
             </importOrder>
             <forbidWildcardImports/>
             <removeUnusedImports/>
+            <trimTrailingWhitespace/>
             <licenseHeader>
               <file>${project.basedir}/config/license-header.txt</file>
             </licenseHeader>
