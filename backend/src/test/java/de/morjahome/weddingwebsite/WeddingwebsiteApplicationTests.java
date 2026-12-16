@@ -1,13 +1,17 @@
 /*
- *  Copyright (C) 2026 The WeddingWebsite Contributors
+ * Copyright (C) 2026 The WeddingWebsite Contributors
  *
- * This file is part of Wedding Website.
+ * This file is part of WeddingWebsite.
  *
- * Wedding Website is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+ * WeddingWebsite is free software: you can redistribute it and/or modify it under the terms
+ *  of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License,
+ *   or (at your option) any later version.
  *
- * Wedding Website is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+ * WeddingWebsite is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even
+ *  the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+ *   for more details.
  *
- * You should have received a copy of the GNU General Public License along with Foobar. If not, see <https://www.gnu.org/licenses/>.
+ * You should have received a copy of the GNU General Public License along with WeddingWebsite. If not, see <https://www.gnu.org/licenses/>.
  */
 
 package de.morjahome.weddingwebsite;
