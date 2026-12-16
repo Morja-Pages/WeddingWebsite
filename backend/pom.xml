@@ -145,8 +145,7 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>
       </plugin>
-      <!-- Declare before failsafe so the report is also written when an integration
-       test fails-->
+      <!-- Declare before failsafe so the report is also written when an integration test fails -->
       <plugin>
         <groupId>org.jacoco</groupId>
         <artifactId>jacoco-maven-plugin</artifactId>
