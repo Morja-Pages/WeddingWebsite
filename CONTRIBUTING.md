@@ -120,6 +120,7 @@ Commit messages follow the [Conventional Commits](https://www.conventionalcommit
 | `feat` | A new feature |
 | `fix` | A bug fix |
 | `docs` | Documentation only |
+| `style` | Formatting only, without changing the behavior (e.g. whitespace, line breaks, comments) |
 | `refactor` | Code changes that neither fix a bug nor add a feature |
 | `test` | Adding or changing tests |
 | `build` | Build system or dependencies |
@@ -212,7 +213,8 @@ As a pull request is squashed into a single commit, it also has a single type. C
 |-----------|----------|
 | A small refactoring or documentation (e.g. a decision record) that is only needed for the change | One pull request with separate commits. The title uses the most significant type (`feat` or `fix` before all other types). |
 | A larger refactoring or a refactoring that affects more than the change | A separate `refactor` pull request that is merged first |
-| Changes unrelated to each other (e.g. a typo in the documentation) | Separate pull requests |
+| Small changes noticed during the work, unrelated to it (e.g. a typo, an outdated sentence) | May be included in the running pull request as separate commits and are listed in its description |
+| Larger changes unrelated to each other | Separate pull requests |
 
 The individual commit messages are kept in the body of the squashed commit.
 
@@ -227,7 +229,7 @@ The individual commit messages are kept in the body of the squashed commit.
 
 ## Changelog
 
-All notable changes are documented in the [Changelog](CHANGELOG.md). It is based on
+All notable changes to the last released version are documented in the [Changelog](CHANGELOG.md). It is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and extended by a fixed list marker per category,
 so the type of each entry is also visible in the raw file:
 

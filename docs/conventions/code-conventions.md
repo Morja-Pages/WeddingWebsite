@@ -449,16 +449,13 @@ cases that cannot reasonably be tested automatically are excluded. The exception
 The test coverage is measured and shown in every pull request. It is a target, not a requirement that blocks a
 merge.
 
-> [!NOTE]
-> The coverage measurement is set up together with the CI pipeline (release `v0.1.0`).
-
 | Area | Target (line coverage) |
 |------|------------------------|
 | Backend | 80 % |
 | Frontend | 70 % |
 
-Generated code (e.g. the API client), configuration classes, DTOs without logic and the application's main class
-are excluded from the coverage.
+The coverage includes all code for now. Once the target is enforced, generated code (e.g. the API client),
+configuration classes, DTOs without logic and the application's main class are excluded.
 
 ---
 
