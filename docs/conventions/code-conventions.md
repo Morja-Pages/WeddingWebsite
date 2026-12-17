@@ -454,8 +454,8 @@ merge.
 | Backend | 80 % |
 | Frontend | 70 % |
 
-Generated code (e.g. the API client), configuration classes, DTOs without logic and the application's main class
-are excluded from the coverage.
+The coverage includes all code for now. Once the target is enforced, generated code (e.g. the API client),
+configuration classes, DTOs without logic and the application's main class are excluded.
 
 ---
 
