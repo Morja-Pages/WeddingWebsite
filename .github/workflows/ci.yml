@@ -1,0 +1,57 @@
+name: CI
+
+run-name: "${{ github.event_name == 'pull_request' && format('CI - PR #{0}', github.event.pull_request.number)
+  || format('CI - {0}', github.ref_name) }}"
+
+on:
+  pull_request:
+  push:
+    branches:
+      - develop
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "${{ format('{0} - {1}', github.workflow, github.ref) }}"
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  backend:
+    name: "Backend: build and test"
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Java
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: 'temurin'
+          java-version: '25'
+          cache: 'maven'
+      - name: Build and test
+        run: ./mvnw -B verify
+      - name: Upload the coverage report
+        id: coverage
+        if: success() || failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coverage-report
+          path: "backend/target/site/jacoco"
+      - name: Link the coverage report
+        if: (success() || failure()) && steps.coverage.outputs.artifact-url != ''
+        env:
+          REPORT_URL: ${{ steps.coverage.outputs.artifact-url }}
+        run: echo "[Coverage report]($REPORT_URL)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the test reports
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-reports
+          path: |
+            backend/target/surefire-reports/
+            backend/target/failsafe-reports/
