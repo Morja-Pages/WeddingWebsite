@@ -13,8 +13,9 @@ only needed to develop and build the frontend: the built frontend consists of st
 Spring Boot application ([ADR-0002](0002-deliver-spring-boot-and-angular-as-single-image.md)). Node.js is therefore
 not part of the container image.
 
-A new major version of Node.js is released every six months. A version with long-term support (LTS) receives updates
-for about two and a half years after its release.
+Up to Node.js 26, a new major version was released every six months, and only the even-numbered versions received
+long-term support (LTS). Starting with Node.js 27, a new major version is released once a year, and every version
+receives LTS. A version enters LTS about six months after its release and then receives updates for 30 months.
 
 Which Node.js version is used?
 
