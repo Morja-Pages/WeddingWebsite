@@ -17,21 +17,21 @@ flowchart LR
     App -.-> GitHub[GitHub]
 ```
 
-| Service | Purpose | Decision |
-|---------|---------|----------|
-| Application | Spring Boot backend with the Angular frontend, one container image | [ADR-0002](../adr/0002-deliver-spring-boot-and-angular-as-single-image.md) |
-| PostgreSQL | Database | [ADR-0003](../adr/0003-use-postgresql-as-database.md) |
-| Object storage | S3-compatible storage for media and assets, e.g. Garage | [ADR-0005](../adr/0005-use-garage-as-object-storage.md) |
-| Malware scanner | ClamAV daemon (`clamd`) | [ADR-0014](../adr/0014-scan-uploaded-media-for-malware.md) |
-| Reverse proxy | Terminates HTTPS and forwards requests to the application, e.g. Caddy | – |
+| Service         | Purpose                                                               | Decision                                                                   |
+| --------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Application     | Spring Boot backend with the Angular frontend, one container image    | [ADR-0002](../adr/0002-deliver-spring-boot-and-angular-as-single-image.md) |
+| PostgreSQL      | Database                                                              | [ADR-0003](../adr/0003-use-postgresql-as-database.md)                      |
+| Object storage  | S3-compatible storage for media and assets, e.g. Garage               | [ADR-0005](../adr/0005-use-garage-as-object-storage.md)                    |
+| Malware scanner | ClamAV daemon (`clamd`)                                               | [ADR-0014](../adr/0014-scan-uploaded-media-for-malware.md)                 |
+| Reverse proxy   | Terminates HTTPS and forwards requests to the application, e.g. Caddy | –                                                                          |
 
 External services are optional and only used if they are configured → [Configuration](configuration.md):
 
-| Service | Purpose |
-|---------|---------|
-| Mail server (SMTP) | E-mail notifications and confirmation e-mails → WW-NOTIFY-001 |
-| Discord | Notifications via webhooks → WW-NOTIFY-001 |
-| GitHub | Transmission of the contact page of the developers → WW-CONTACT-002 |
+| Service            | Purpose                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Mail server (SMTP) | E-mail notifications and confirmation e-mails → WW-NOTIFY-001       |
+| Discord            | Notifications via webhooks → WW-NOTIFY-001                          |
+| GitHub             | Transmission of the contact page of the developers → WW-CONTACT-002 |
 
 ## Network
 
@@ -42,12 +42,12 @@ External services are optional and only used if they are configured → [Configu
 
 ## Data
 
-| Data | Stored in | Needs a backup |
-|------|-----------|----------------|
-| Database | Volume of PostgreSQL | Yes |
-| Media and assets | Volume of the object storage | Yes |
-| Incomplete uploads | Temporary directory of the application, on a volume | No |
-| Signatures of the malware scanner | Volume of the malware scanner | No, they are downloaded again |
+| Data                              | Stored in                                           | Needs a backup                |
+| --------------------------------- | --------------------------------------------------- | ----------------------------- |
+| Database                          | Volume of PostgreSQL                                | Yes                           |
+| Media and assets                  | Volume of the object storage                        | Yes                           |
+| Incomplete uploads                | Temporary directory of the application, on a volume | No                            |
+| Signatures of the malware scanner | Volume of the malware scanner                       | No, they are downloaded again |
 
 Database and object storage have to be backed up together, as the database references the files in the object
 storage. How backups are made is outside of the scope of the application.

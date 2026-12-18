@@ -10,7 +10,7 @@ functions and not media in the sense of this file.
 
 ### WW-MEDIA-001: Upload Links
 
-*Dependencies: [WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)*
+_Dependencies: [WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)_
 
 Users upload media via upload links. The hosts manage the upload links in the host area.
 
@@ -38,7 +38,7 @@ immediately. The name and the assigned files of the upload link remain unchanged
 
 ### WW-MEDIA-002: Upload Page
 
-*Dependencies: [WW-MEDIA-001](#ww-media-001-upload-links), [WW-MEDIA-003](#ww-media-003-supported-formats-and-limits)*
+_Dependencies: [WW-MEDIA-001](#ww-media-001-upload-links), [WW-MEDIA-003](#ww-media-003-supported-formats-and-limits)_
 
 The upload page is opened via an active upload link and can be used without login.
 
@@ -68,10 +68,10 @@ page. The list is not kept after the visit.
 
 **Formats:** The following formats are supported, as they can be used on all common operating systems:
 
-| Kind | Formats |
-|------|---------|
+| Kind   | Formats   |
+| ------ | --------- |
 | Images | JPEG, PNG |
-| Videos | MP4, MOV |
+| Videos | MP4, MOV  |
 
 The hosts can deselect single formats → [WW-SET-002](settings.md#ww-set-002-host-settings). Files of other formats are
 rejected with a message naming the allowed formats.
@@ -95,7 +95,7 @@ where it stopped, instead of starting again, as long as the upload page is open.
 
 ### WW-MEDIA-005: Duplicate Files
 
-*Dependencies: [WW-MEDIA-002](#ww-media-002-upload-page), [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine)*
+_Dependencies: [WW-MEDIA-002](#ww-media-002-upload-page), [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine)_
 
 Before a file is uploaded, it is checked whether a file with identical content already exists, regardless of who
 uploaded it.
@@ -110,17 +110,17 @@ its preview (e.g. the name of the uploader) is never shown.
 
 ### WW-MEDIA-006: Malware Scan and Quarantine
 
-*Dependencies: [WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)*
+_Dependencies: [WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)_
 
 Every uploaded file is scanned for malware after the upload has been completed. The user does not wait for the scan.
 
 **Scan Status:**
 
-| Status | Meaning |
-|--------|---------|
-| Pending | The file has not been scanned yet, or the scan could not be completed |
-| Clean | The scan was completed and no malware was found |
-| Quarantined | Malware was found, or the file exceeded a limit of the scan |
+| Status      | Meaning                                                               |
+| ----------- | --------------------------------------------------------------------- |
+| Pending     | The file has not been scanned yet, or the scan could not be completed |
+| Clean       | The scan was completed and no malware was found                       |
+| Quarantined | Malware was found, or the file exceeded a limit of the scan           |
 
 **Processing:** Only files with the status clean are processed (e.g. previews are generated), shown in galleries and
 included in downloads for users. Files with the status pending are scanned again later. If a file is still pending after
@@ -153,7 +153,7 @@ hosts → [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine).
 
 ### WW-MEDIA-008: Gallery Links
 
-*Dependencies: [WW-MEDIA-001](#ww-media-001-upload-links)*
+_Dependencies: [WW-MEDIA-001](#ww-media-001-upload-links)_
 
 Users view the released media via gallery links. The hosts manage the gallery links in the host area.
 
@@ -177,7 +177,7 @@ immediately.
 
 ### WW-MEDIA-009: Gallery
 
-*Dependencies: [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine), [WW-MEDIA-008](#ww-media-008-gallery-links)*
+_Dependencies: [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine), [WW-MEDIA-008](#ww-media-008-gallery-links)_
 
 The gallery is opened via an active gallery link and can be used without login. It shows all files of the selected
 upload links that are clean and not hidden.
@@ -197,7 +197,7 @@ archive, containing one folder per upload link.
 
 ### WW-MEDIA-010: Managing Media
 
-*Dependencies: [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine)*
+_Dependencies: [WW-MEDIA-006](#ww-media-006-malware-scan-and-quarantine)_
 
 The hosts manage all uploaded files in the host area.
 
@@ -219,7 +219,7 @@ archive with one folder per upload link.
 
 ### WW-MEDIA-011: Storage
 
-*Dependencies: [WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)*
+_Dependencies: [WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)_
 
 **Usage:** The host area shows the storage used by media in relation to the storage space for media.
 

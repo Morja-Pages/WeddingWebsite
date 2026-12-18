@@ -19,28 +19,28 @@ placeholders → [AGENTS.md](../../AGENTS.md).
 The settings of the operator → WW-SET-001 are mapped to the following variables. The default values and allowed
 values are defined in the specification.
 
-| Setting | Environment variable |
-|---------|----------------------|
-| Failed login attempts before the lock | `WEDDINGWEBSITE_LOGIN_MAX_FAILED_ATTEMPTS` |
-| Duration of the login lock in minutes | `WEDDINGWEBSITE_LOGIN_LOCK_MINUTES` |
-| Session timeout in minutes | `WEDDINGWEBSITE_SESSION_TIMEOUT_MINUTES` |
-| Submissions per origin within the spam period | `WEDDINGWEBSITE_SPAM_MAX_SUBMISSIONS` |
-| Spam period in minutes | `WEDDINGWEBSITE_SPAM_PERIOD_MINUTES` |
-| Storage space for media in GB | `WEDDINGWEBSITE_MEDIA_STORAGE_SPACE_GB` |
-| Access to GitHub | `WEDDINGWEBSITE_GITHUB_TOKEN` |
+| Setting                                       | Environment variable                       |
+| --------------------------------------------- | ------------------------------------------ |
+| Failed login attempts before the lock         | `WEDDINGWEBSITE_LOGIN_MAX_FAILED_ATTEMPTS` |
+| Duration of the login lock in minutes         | `WEDDINGWEBSITE_LOGIN_LOCK_MINUTES`        |
+| Session timeout in minutes                    | `WEDDINGWEBSITE_SESSION_TIMEOUT_MINUTES`   |
+| Submissions per origin within the spam period | `WEDDINGWEBSITE_SPAM_MAX_SUBMISSIONS`      |
+| Spam period in minutes                        | `WEDDINGWEBSITE_SPAM_PERIOD_MINUTES`       |
+| Storage space for media in GB                 | `WEDDINGWEBSITE_MEDIA_STORAGE_SPACE_GB`    |
+| Access to GitHub                              | `WEDDINGWEBSITE_GITHUB_TOKEN`              |
 
 ### Connections and Secrets
 
 The application additionally needs the following values, which are not settings in the sense of the specification:
 
-| Value | Environment variable | Required |
-|-------|----------------------|----------|
-| Public address of the website, used for links in notifications and QR codes | `WEDDINGWEBSITE_PUBLIC_URL` | Yes |
-| Key for encrypting secrets in the database (SMTP password, Discord webhooks) | `WEDDINGWEBSITE_ENCRYPTION_KEY` | Yes |
-| Database address, user and password | `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` | Yes |
-| Object storage address, bucket and access keys | `WEDDINGWEBSITE_STORAGE_ENDPOINT`, `WEDDINGWEBSITE_STORAGE_BUCKET`, `WEDDINGWEBSITE_STORAGE_ACCESS_KEY`, `WEDDINGWEBSITE_STORAGE_SECRET_KEY` | Yes |
-| Address of the malware scanner | `WEDDINGWEBSITE_SCANNER_HOST`, `WEDDINGWEBSITE_SCANNER_PORT` | Yes |
-| Directory for incomplete uploads | `WEDDINGWEBSITE_UPLOAD_DIRECTORY` | No, defaults to a directory in the container |
+| Value                                                                        | Environment variable                                                                                                                         | Required                                     |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| Public address of the website, used for links in notifications and QR codes  | `WEDDINGWEBSITE_PUBLIC_URL`                                                                                                                  | Yes                                          |
+| Key for encrypting secrets in the database (SMTP password, Discord webhooks) | `WEDDINGWEBSITE_ENCRYPTION_KEY`                                                                                                              | Yes                                          |
+| Database address, user and password                                          | `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`                                                          | Yes                                          |
+| Object storage address, bucket and access keys                               | `WEDDINGWEBSITE_STORAGE_ENDPOINT`, `WEDDINGWEBSITE_STORAGE_BUCKET`, `WEDDINGWEBSITE_STORAGE_ACCESS_KEY`, `WEDDINGWEBSITE_STORAGE_SECRET_KEY` | Yes                                          |
+| Address of the malware scanner                                               | `WEDDINGWEBSITE_SCANNER_HOST`, `WEDDINGWEBSITE_SCANNER_PORT`                                                                                 | Yes                                          |
+| Directory for incomplete uploads                                             | `WEDDINGWEBSITE_UPLOAD_DIRECTORY`                                                                                                            | No, defaults to a directory in the container |
 
 The encryption key cannot be changed without losing the encrypted secrets. In that case, the hosts have to enter the
 SMTP password and the Discord webhooks again.
@@ -60,12 +60,12 @@ docker compose run --rm app host create --username anna
 Without Docker, the same command is run with `java -jar weddingwebsite.jar host create --username anna`. The command
 works independently of where the application runs.
 
-| Command | Purpose |
-|---------|---------|
-| `host create --username <name>` | Creates a host account |
-| `host set-password --username <name>` | Sets a new password, e.g. if a host forgot it |
-| `host list` | Lists all host accounts with the time until which they are locked → WW-HOST-002 |
-| `host delete --username <name>` | Deletes a host account after a confirmation |
+| Command                               | Purpose                                                                         |
+| ------------------------------------- | ------------------------------------------------------------------------------- |
+| `host create --username <name>`       | Creates a host account                                                          |
+| `host set-password --username <name>` | Sets a new password, e.g. if a host forgot it                                   |
+| `host list`                           | Lists all host accounts with the time until which they are locked → WW-HOST-002 |
+| `host delete --username <name>`       | Deletes a host account after a confirmation                                     |
 
 **Passwords:** A password is never passed as an argument, as it would be stored in the shell history and be visible in
 the list of processes. The command asks for it without showing the input. Scripts can pass it with `--password-stdin`.

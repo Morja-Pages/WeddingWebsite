@@ -53,16 +53,16 @@ after another, e.g. a civil wedding followed by a church wedding, but never at t
 
 **Event Data:**
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| Name | Yes | The name of the event, e.g. "Civil Wedding" |
-| Hosts | Yes | Who hosts the event |
-| Date | Yes | The date of the event |
-| Time | No | The start time of the event |
-| Location | No | The location of the event |
-| Time Zone | Yes | The time zone in which all dates and times of the event are shown and evaluated |
-| Default Language | Yes | The language in which the public website is shown by default, German or English |
-| Response Deadline | No | → [WW-RSVP-007](rsvp.md#ww-rsvp-007-response-deadline) |
+| Field             | Required | Description                                                                     |
+| ----------------- | -------- | ------------------------------------------------------------------------------- |
+| Name              | Yes      | The name of the event, e.g. "Civil Wedding"                                     |
+| Hosts             | Yes      | Who hosts the event                                                             |
+| Date              | Yes      | The date of the event                                                           |
+| Time              | No       | The start time of the event                                                     |
+| Location          | No       | The location of the event                                                       |
+| Time Zone         | Yes      | The time zone in which all dates and times of the event are shown and evaluated |
+| Default Language  | Yes      | The language in which the public website is shown by default, German or English |
+| Response Deadline | No       | → [WW-RSVP-007](rsvp.md#ww-rsvp-007-response-deadline)                          |
 
 **Editing:** The hosts can change the data of the current event at any time, e.g. to correct a typo. If the date is
 changed to a day before the defined response deadline, the response deadline is set to the date of the event
@@ -97,24 +97,24 @@ reactivated.
 The host area always shows the name of the current event. Menu items that require the attention of the hosts show a
 marker with the number of affected items, e.g. the number of quarantined files.
 
-| Menu Item | Content |
-|-----------|---------|
-| Dashboard | Key figures of the current event → [WW-HOST-006](#ww-host-006-dashboard) |
-| Activity | What happened on the website over time → [WW-HOST-007](#ww-host-007-activity-statistics) |
-| Event | Data of the current event, creating a new event, past events → [WW-HOST-004](#ww-host-004-events) |
-| RSVP | Questions, responses and statistics → [RSVP](rsvp.md) |
-| Content | Landing page, wish list and FAQ → [Landing Page](landing-page.md), [Wish List](wishlist.md), [FAQ](faq.md) |
-| Media | Upload links, gallery links, files, quarantine and storage → [Media](media.md) |
-| Notifications | Channels and events, alert channel and failed notifications → [Notifications](notifications.md) |
-| Messages | General requests and privacy requests in separate overviews → [WW-CONTACT-004](contact.md#ww-contact-004-contact-form-for-the-hosts) |
-| Legal | Legal notice and privacy information → [Legal](legal.md) |
-| Account | Changing the own password and logging out → [WW-HOST-001](#ww-host-001-access) |
+| Menu Item     | Content                                                                                                                              |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Dashboard     | Key figures of the current event → [WW-HOST-006](#ww-host-006-dashboard)                                                             |
+| Activity      | What happened on the website over time → [WW-HOST-007](#ww-host-007-activity-statistics)                                             |
+| Event         | Data of the current event, creating a new event, past events → [WW-HOST-004](#ww-host-004-events)                                    |
+| RSVP          | Questions, responses and statistics → [RSVP](rsvp.md)                                                                                |
+| Content       | Landing page, wish list and FAQ → [Landing Page](landing-page.md), [Wish List](wishlist.md), [FAQ](faq.md)                           |
+| Media         | Upload links, gallery links, files, quarantine and storage → [Media](media.md)                                                       |
+| Notifications | Channels and events, alert channel and failed notifications → [Notifications](notifications.md)                                      |
+| Messages      | General requests and privacy requests in separate overviews → [WW-CONTACT-004](contact.md#ww-contact-004-contact-form-for-the-hosts) |
+| Legal         | Legal notice and privacy information → [Legal](legal.md)                                                                             |
+| Account       | Changing the own password and logging out → [WW-HOST-001](#ww-host-001-access)                                                       |
 
 ---
 
 ### WW-HOST-006: Dashboard
 
-*Dependencies: [WW-HOST-004](#ww-host-004-events)*
+_Dependencies: [WW-HOST-004](#ww-host-004-events)_
 
 The dashboard is the start page of the host area and shows the key figures of the current event:
 
@@ -131,7 +131,7 @@ The dashboard is the start page of the host area and shows the key figures of th
 
 ### WW-HOST-007: Activity Statistics
 
-*Dependencies: [WW-HOST-004](#ww-host-004-events), [WW-NOTIFY-004](notifications.md#ww-notify-004-summaries)*
+_Dependencies: [WW-HOST-004](#ww-host-004-events), [WW-NOTIFY-004](notifications.md#ww-notify-004-summaries)_
 
 The host area shows what happened on the website over time, based on the activities that are recorded for the
 notifications → [WW-NOTIFY-004](notifications.md#ww-notify-004-summaries).

@@ -8,7 +8,7 @@ about the current event at a glance. Its content belongs to the event →
 
 ### WW-LAND-001: Landing Page
 
-*Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events), [WW-LAND-002](#ww-land-002-content-blocks)*
+_Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events), [WW-LAND-002](#ww-land-002-content-blocks)_
 
 The landing page always shows the current event and is never empty.
 
@@ -29,14 +29,14 @@ block, it fills the landing page below the header.
 
 **Block Types:**
 
-| Block Type | Content |
-|------------|---------|
-| Title Image | An image with a heading and an optional subtitle |
-| Key Facts | The hosts, the date and, if defined, the time and the location of the current event, taken from the event data → [WW-HOST-004](host-area.md#ww-host-004-events) |
-| Text | Formatted text with headings, bold and italic text, lists and links |
-| Schedule | A list of entries, each with a description and optionally a time and a location |
-| Image | An image with an optional caption |
-| Countdown | The remaining time until the event → [WW-LAND-003](#ww-land-003-countdown) |
+| Block Type              | Content                                                                                                                                                                 |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Title Image             | An image with a heading and an optional subtitle                                                                                                                        |
+| Key Facts               | The hosts, the date and, if defined, the time and the location of the current event, taken from the event data → [WW-HOST-004](host-area.md#ww-host-004-events)         |
+| Text                    | Formatted text with headings, bold and italic text, lists and links                                                                                                     |
+| Schedule                | A list of entries, each with a description and optionally a time and a location                                                                                         |
+| Image                   | An image with an optional caption                                                                                                                                       |
+| Countdown               | The remaining time until the event → [WW-LAND-003](#ww-land-003-countdown)                                                                                              |
 | Location and Directions | An address, notes (e.g. on parking) and buttons to open the address as a destination in external map applications → [WW-LAND-004](#ww-land-004-location-and-directions) |
 
 **Managing Blocks:** The hosts can create, change, reorder, show, hide and delete content blocks, except for the
@@ -51,7 +51,7 @@ restrictions of the key facts block. Hidden blocks are not shown to users.
 
 ### WW-LAND-003: Countdown
 
-*Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events)*
+_Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events)_
 
 The countdown shows the remaining time until the date and, if defined, the time of the current event, in the time
 zone of the event. If no time is defined, it counts down to the beginning of the day.
@@ -89,7 +89,7 @@ part of upload links, galleries or the malware scan of media.
 
 ### WW-LAND-006: Editing and Preview
 
-*Dependencies: [WW-LAND-002](#ww-land-002-content-blocks)*
+_Dependencies: [WW-LAND-002](#ww-land-002-content-blocks)_
 
 **Editing:** The hosts edit the landing page of the current event in the host area. Changes are not visible to users
 until the hosts save them.

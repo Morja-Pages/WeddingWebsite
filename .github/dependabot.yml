@@ -33,3 +33,20 @@ updates:
     groups:
       actions-minor-and-patch:
         update-types: ["minor", "patch"]
+
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: tuesday
+      time: "02:00"
+      timezone: "Europe/Berlin"
+    commit-message:
+      prefix: "build"
+      include: "scope"
+    pull-request-branch-name:
+      template: "{prefix}/tools/{name}"
+      branch-name-case: lowercase
+    groups:
+      tools-minor-and-patch:
+        update-types: ["minor", "patch"]

@@ -12,26 +12,26 @@ The following table gives an overview. The detailed behavior of the website is d
 [functional specification](docs/specification/README.md), its structure in the
 [technical design](docs/design/README.md).
 
-| Area | Description |
-|------|-------------|
-| **Landing page** | Welcomes guests and shows the most important information at a glance. Texts and images are maintained by the host. |
-| **Response (RSVP)** | Guests accept or decline the invitation using a form and can edit their response via an edit link. The questions are configurable by the host. New responses are stored and the hosts are notified by e-mail and/or Discord webhook. |
-| **Wish list** | A list of gift ideas for inspiration, maintained by the host. |
-| **FAQ** | Frequently asked questions and their answers, maintained by the host. |
-| **Photo & video sharing** | Guests upload photos and videos via a QR code or link. Access to the media is restricted to the host, who can share read access via a separate link or QR code. |
-| **Host area** | A protected area to manage all content and settings. |
+| Area                      | Description                                                                                                                                                                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Landing page**          | Welcomes guests and shows the most important information at a glance. Texts and images are maintained by the host.                                                                                                                   |
+| **Response (RSVP)**       | Guests accept or decline the invitation using a form and can edit their response via an edit link. The questions are configurable by the host. New responses are stored and the hosts are notified by e-mail and/or Discord webhook. |
+| **Wish list**             | A list of gift ideas for inspiration, maintained by the host.                                                                                                                                                                        |
+| **FAQ**                   | Frequently asked questions and their answers, maintained by the host.                                                                                                                                                                |
+| **Photo & video sharing** | Guests upload photos and videos via a QR code or link. Access to the media is restricted to the host, who can share read access via a separate link or QR code.                                                                      |
+| **Host area**             | A protected area to manage all content and settings.                                                                                                                                                                                 |
 
 ## Tech Stack
 
-| Layer | Technology |
-|-------|------------|
-| Backend | Java, Spring Boot |
-| Frontend | Angular, TypeScript |
-| Database | PostgreSQL with Flyway migrations |
+| Layer          | Technology                                                |
+| -------------- | --------------------------------------------------------- |
+| Backend        | Java, Spring Boot                                         |
+| Frontend       | Angular, TypeScript                                       |
+| Database       | PostgreSQL with Flyway migrations                         |
 | Object storage | [Garage](https://garagehq.deuxfleurs.fr/) (S3-compatible) |
-| Reverse proxy | Caddy |
-| Deployment | Docker / Docker Compose |
-| CI | GitHub Actions |
+| Reverse proxy  | Caddy                                                     |
+| Deployment     | Docker / Docker Compose                                   |
+| CI             | GitHub Actions                                            |
 
 ### Architecture
 

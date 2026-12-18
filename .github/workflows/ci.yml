@@ -30,9 +30,9 @@ jobs:
       - name: Set up Java
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
-          distribution: 'temurin'
-          java-version: '25'
-          cache: 'maven'
+          distribution: "temurin"
+          java-version: "25"
+          cache: "maven"
       - name: Build and test
         run: ./mvnw -B verify
       - name: Upload the coverage report
@@ -55,3 +55,19 @@ jobs:
           path: |
             backend/target/surefire-reports/
             backend/target/failsafe-reports/
+
+  format:
+    name: "Format: check"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: ".nvmrc"
+          cache: "npm"
+      - name: Install the tools
+        run: npm ci
+      - name: Check the format
+        run: npm run format:check

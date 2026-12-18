@@ -1,14 +1,14 @@
 services:
   postgres:
-    image: 'postgres:18'
+    image: "postgres:18"
     environment:
-      - 'POSTGRES_DB=weddingwebsitedb'
-      - 'POSTGRES_PASSWORD=weddingwebsitepw'
-      - 'POSTGRES_USER=weddingwebsiteuser'
+      - "POSTGRES_DB=weddingwebsitedb"
+      - "POSTGRES_PASSWORD=weddingwebsitepw"
+      - "POSTGRES_USER=weddingwebsiteuser"
     ports:
-      - '127.0.0.1:5432:5432'
+      - "127.0.0.1:5432:5432"
     volumes:
-      - 'postgres_data:/var/lib/postgresql'
+      - "postgres_data:/var/lib/postgresql"
 
 volumes:
   postgres_data:

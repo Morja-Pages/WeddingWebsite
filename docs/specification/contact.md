@@ -9,7 +9,7 @@ regarding their personal data. Both are reached via the contact overview →
 
 ### WW-CONTACT-001: Contact Page
 
-*Dependencies: [WW-RSVP-008](rsvp.md#ww-rsvp-008-spam-protection)*
+_Dependencies: [WW-RSVP-008](rsvp.md#ww-rsvp-008-spam-protection)_
 
 **Purpose:** The contact page states clearly that it is a service of the developers of the website and not related
 to the hosts. Questions about the event are referred to the hosts and the FAQ.
@@ -19,11 +19,11 @@ to the hosts. Questions about the event are referred to the hosts and the FAQ.
 
 **Form:**
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| Category | Yes | Problem with the website, accessibility barrier, security issue or other |
-| Message | Yes | The description of the request |
-| E-mail address | No | An e-mail address for questions of the developers. The form points out that providing it is recommended, as the developers cannot answer otherwise. |
+| Field          | Required | Description                                                                                                                                         |
+| -------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Category       | Yes      | Problem with the website, accessibility barrier, security issue or other                                                                            |
+| Message        | Yes      | The description of the request                                                                                                                      |
+| E-mail address | No       | An e-mail address for questions of the developers. The form points out that providing it is recommended, as the developers cannot answer otherwise. |
 
 **Spam Protection:** The form is protected against automated submissions in the same way as the RSVP form →
 [WW-RSVP-008](rsvp.md#ww-rsvp-008-spam-protection).
@@ -37,16 +37,16 @@ vulnerability reporting for security issues. Using these links requires a GitHub
 
 ### WW-CONTACT-002: Transmission
 
-*Dependencies: [WW-CONTACT-001](#ww-contact-001-contact-page)*
+_Dependencies: [WW-CONTACT-001](#ww-contact-001-contact-page)_
 
 Messages are transmitted directly to the repository of the project on GitHub and are not stored by the website.
 
-| Category | Target | Visibility |
-|----------|--------|------------|
-| Security issue | A private vulnerability report | Only the maintainers of the project |
-| Problem with the website | A discussion in the category "Problem with the website" | Public |
-| Accessibility barrier | A discussion in the category "Accessibility barrier" | Public |
-| Other | A discussion in the category "Other" | Public |
+| Category                 | Target                                                  | Visibility                          |
+| ------------------------ | ------------------------------------------------------- | ----------------------------------- |
+| Security issue           | A private vulnerability report                          | Only the maintainers of the project |
+| Problem with the website | A discussion in the category "Problem with the website" | Public                              |
+| Accessibility barrier    | A discussion in the category "Accessibility barrier"    | Public                              |
+| Other                    | A discussion in the category "Other"                    | Public                              |
 
 **Discussion Categories:** The discussions of the repository have one category for each public category of the form.
 Further categories (e.g. for announcements, ideas or questions) are only used on GitHub directly.
@@ -70,12 +70,12 @@ vulnerability reporting, depending on the selected category.
 The website provides a `security.txt` file according to [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116) at
 `/.well-known/security.txt`, so that security researchers find the contact for reporting vulnerabilities.
 
-| Field | Content |
-|-------|---------|
-| Contact | The private vulnerability reporting of the repository. The contact page cannot be listed, as its address depends on the installation of the website |
-| Expires | The date after which the information is considered outdated |
-| Policy | The security policy of the project |
-| Preferred-Languages | German and English |
+| Field               | Content                                                                                                                                             |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Contact             | The private vulnerability reporting of the repository. The contact page cannot be listed, as its address depends on the installation of the website |
+| Expires             | The date after which the information is considered outdated                                                                                         |
+| Policy              | The security policy of the project                                                                                                                  |
+| Preferred-Languages | German and English                                                                                                                                  |
 
 The file is maintained in the repository and delivered unchanged by every installation of the website. The expiry
 date is updated with every release.
@@ -84,9 +84,9 @@ date is updated with every release.
 
 ### WW-CONTACT-004: Contact Form for the Hosts
 
-*Dependencies: [WW-RSVP-008](rsvp.md#ww-rsvp-008-spam-protection),
+_Dependencies: [WW-RSVP-008](rsvp.md#ww-rsvp-008-spam-protection),
 [WW-NOTIFY-003](notifications.md#ww-notify-003-events-and-frequency),
-[WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)*
+[WW-NOTIFY-005](notifications.md#ww-notify-005-alert-channel)_
 
 Users can send messages to the hosts, e.g. general questions, changes of a response after the response deadline or
 requests regarding their personal data. The form is opened via the contact overview →
@@ -94,12 +94,12 @@ requests regarding their personal data. The form is opened via the contact overv
 
 **Form:**
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| Type | Yes | General request, or a privacy request for the access to, the correction or the deletion of personal data |
-| Name | For privacy requests | The name of the sender |
-| E-mail address | For privacy requests | The address to which the hosts send their answer. For general requests, the form points out that the hosts cannot answer without it |
-| Message | Yes for general requests, otherwise no | The request, e.g. which data a privacy request refers to |
+| Field          | Required                               | Description                                                                                                                         |
+| -------------- | -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Type           | Yes                                    | General request, or a privacy request for the access to, the correction or the deletion of personal data                            |
+| Name           | For privacy requests                   | The name of the sender                                                                                                              |
+| E-mail address | For privacy requests                   | The address to which the hosts send their answer. For general requests, the form points out that the hosts cannot answer without it |
+| Message        | Yes for general requests, otherwise no | The request, e.g. which data a privacy request refers to                                                                            |
 
 The form is protected against automated submissions in the same way as the RSVP form →
 [WW-RSVP-008](rsvp.md#ww-rsvp-008-spam-protection).

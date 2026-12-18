@@ -231,11 +231,11 @@ sanitized when it is rendered → [Code Conventions](../conventions/code-convent
 
 The application runs as a single instance, so background jobs run in this instance without coordination.
 
-| Job | Package | Interval | Purpose |
-|-----|---------|----------|---------|
-| Scan of pending files | `media` | Every minute | Scans and processes pending files and sends the alert for files pending too long → WW-MEDIA-006 |
-| Cleanup of incomplete uploads | `media` | Daily | Deletes incomplete uploads from the temporary directory |
-| Delivery of the outbox | `notification` | Every minute | Sends pending messages and their retries → WW-NOTIFY-006 |
-| Summaries | `notification` | Every quarter of an hour | Creates due summaries → WW-NOTIFY-004 |
-| Deletion of privacy requests | `message` | Daily | Deletes privacy requests three years after they were handled → WW-CONTACT-004 |
-| Cleanup of assets | `asset` | Daily | Deletes assets that are no longer referenced → [Data Model](data-model.md) |
+| Job                           | Package        | Interval                 | Purpose                                                                                         |
+| ----------------------------- | -------------- | ------------------------ | ----------------------------------------------------------------------------------------------- |
+| Scan of pending files         | `media`        | Every minute             | Scans and processes pending files and sends the alert for files pending too long → WW-MEDIA-006 |
+| Cleanup of incomplete uploads | `media`        | Daily                    | Deletes incomplete uploads from the temporary directory                                         |
+| Delivery of the outbox        | `notification` | Every minute             | Sends pending messages and their retries → WW-NOTIFY-006                                        |
+| Summaries                     | `notification` | Every quarter of an hour | Creates due summaries → WW-NOTIFY-004                                                           |
+| Deletion of privacy requests  | `message`      | Daily                    | Deletes privacy requests three years after they were handled → WW-CONTACT-004                   |
+| Cleanup of assets             | `asset`        | Daily                    | Deletes assets that are no longer referenced → [Data Model](data-model.md)                      |

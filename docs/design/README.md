@@ -9,26 +9,26 @@ not where or on which machine they run.
 
 ## Delimitation
 
-| Document | Answers |
-|----------|---------|
-| [Functional specification](../specification/README.md) | **What** the website does from a functional point of view |
-| [Architecture decision records](../adr/README.md) | **Why** a technical decision was made, with its alternatives |
-| [Code conventions](../conventions/code-conventions.md) | **How** code is written |
-| Technical design | **How** the software is structured and how its parts work together |
+| Document                                               | Answers                                                            |
+| ------------------------------------------------------ | ------------------------------------------------------------------ |
+| [Functional specification](../specification/README.md) | **What** the website does from a functional point of view          |
+| [Architecture decision records](../adr/README.md)      | **Why** a technical decision was made, with its alternatives       |
+| [Code conventions](../conventions/code-conventions.md) | **How** code is written                                            |
+| Technical design                                       | **How** the software is structured and how its parts work together |
 
 The technical design refers to requirements of the specification by their IDs (e.g. `WW-RSVP-001`) and to decisions by
 their ADR number, instead of repeating them. It has no requirement IDs of its own.
 
 ## Structure
 
-| File | Content |
-|------|---------|
+| File                                  | Content                                                                                                                   |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | [Building Blocks](building-blocks.md) | Structure of the repository, packages of the backend and folders of the frontend, their responsibilities and dependencies |
-| [Data Model](data-model.md) | Tables of the database, their columns and relations |
-| [API](api.md) | Map of the REST API and the requirements its resources serve |
-| [Flows](flows.md) | Technical flows, e.g. of uploads, notifications and sessions, and the background jobs |
-| [Configuration](configuration.md) | Configuration and administration of the application by the operator |
-| [Runtime Environment](runtime.md) | Services the application needs at runtime, their network and data |
+| [Data Model](data-model.md)           | Tables of the database, their columns and relations                                                                       |
+| [API](api.md)                         | Map of the REST API and the requirements its resources serve                                                              |
+| [Flows](flows.md)                     | Technical flows, e.g. of uploads, notifications and sessions, and the background jobs                                     |
+| [Configuration](configuration.md)     | Configuration and administration of the application by the operator                                                       |
+| [Runtime Environment](runtime.md)     | Services the application needs at runtime, their network and data                                                         |
 
 ## Changing the Technical Design
 
