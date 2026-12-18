@@ -39,3 +39,6 @@ The complete workflow is described in [ADR-0001](0001-record-architecture-decisi
 | [0015](0015-open-website-with-edit-links-for-responses.md) | Open website without guest accounts, with edit links for responses | Accepted | 2026-12-02 |
 | [0016](0016-use-maven-as-build-tool-of-backend.md) | Use Maven as the build tool of the backend | Accepted | 2026-12-13 |
 | [0017](0017-use-java-25-lts-for-backend.md) | Use Java 25 LTS for the backend | Accepted | 2026-12-13 |
+| [0018](0018-use-npm-as-package-manager.md) | Use npm as the package manager | Proposed | 2026-12-18 |
+| [0019](0019-use-node-26-lts-for-frontend.md) | Use Node.js 26 LTS for the frontend | Proposed | 2026-12-18 |
+| [0020](0020-manage-repository-tools-in-root-package.md) | Manage repository-wide tools in a package of the repository root | Proposed | 2026-12-18 |
