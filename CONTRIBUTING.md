@@ -316,5 +316,4 @@ of the backend and the GitHub Actions and opens pull requests against `develop`:
 Security updates are opened as soon as a vulnerability is known, independent of the schedule.
 
 The maintainer reviews these pull requests like any other and merges them with squash. They need no changelog entry,
-unless the update changes something users notice. The Maven Wrapper is not covered by Dependabot and is updated
-manually with `./mvnw wrapper:wrapper`.
+unless the update changes something users notice.
