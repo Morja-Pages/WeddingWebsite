@@ -55,6 +55,7 @@ jobs:
           path: |
             backend/target/surefire-reports/
             backend/target/failsafe-reports/
+
   format:
     name: "Format: check"
     runs-on: ubuntu-latest
