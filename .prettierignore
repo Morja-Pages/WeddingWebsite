@@ -1,0 +1,6 @@
+# Generated files and files of other tools
+package-lock.json
+backend/target/
+backend/mvnw
+backend/mvnw.cmd
+backend/.mvn/
