@@ -18,6 +18,7 @@ and make sure you understand it.
 | [Releases](#releases) |
 | [Code Conventions](#code-conventions) |
 | [AI Agents](#ai-agents) |
+| [Dependency Updates](#dependency-updates) |
 
 ---
 
@@ -91,6 +92,7 @@ Release branches are named after the version they prepare, in lowercase with hyp
 - `release/<version>`, e.g. `release/1.0.0`
 
 Branches created by AI agents follow their own convention, see [AI Agents](#ai-agents).
+Branches created by Dependabot follow its own convention, see [Dependency Updates](#dependency-updates).
 
 ---
 
@@ -222,7 +224,7 @@ The individual commit messages are kept in the body of the squashed commit.
 
 | Pull request | Strategy | Reason |
 |--------------|----------|--------|
-| `feature/*`, `bugfix/*`, `docs/*` → `develop` | **Squash and merge** | One commit per change keeps the history of `develop` clean. |
+| `feature/*`, `bugfix/*`, `docs/*`, `chore/*`, `ai/*`, `dependabot/*` → `develop`| **Squash and merge** | One commit per change keeps the history of `develop` clean. |
 | `release/*`, `hotfix/*` → `master` / `develop` | **Merge commit** | Keeps `master` and `develop` in a shared history. Squashing would cause conflicts on every following release. |
 
 ---
@@ -297,3 +299,22 @@ This repository is also worked on with AI coding agents. The rules for all agent
 [AGENTS.md](AGENTS.md). Agent-specific files may add details and take precedence in case of a contradiction.
 In short: agents only change code when explicitly asked, work on `ai/<agent>/<name>` branches and never
 merge their own pull requests. Every change made by an agent is reviewed by the maintainer.
+
+---
+
+## Dependency Updates
+
+Dependencies are kept up to date with [Dependabot](https://docs.github.com/en/code-security/dependabot), configured
+in [`.github/dependabot.yml`](.github/dependabot.yml). Every Tuesday night, Dependabot checks the Maven dependencies
+of the backend and the GitHub Actions and opens pull requests against `develop`:
+
+- Minor and patch updates are grouped into one pull request per area.
+- Every major update gets its own pull request.
+- Commit messages and pull request titles use `build(deps)` for the backend and `ci(deps)` for GitHub Actions.
+- Branches are named `dependabot/backend/<update>` and `dependabot/ci/<update>`.
+
+Security updates are opened as soon as a vulnerability is known, independent of the schedule.
+
+The maintainer reviews these pull requests like any other and merges them with squash. They need no changelog entry,
+unless the update changes something users notice. The Maven Wrapper is not covered by Dependabot and is updated
+manually with `./mvnw wrapper:wrapper`.
