@@ -1,10 +1,19 @@
 import { TestBed } from '@angular/core/testing';
+import { TranslocoTestingModule } from '@jsverse/transloco';
 import { App } from './app';
+import de from '../../public/i18n/de.json';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [App],
+      imports: [
+        App,
+        TranslocoTestingModule.forRoot({
+          langs: { de },
+          translocoConfig: { availableLangs: ['de', 'en'], defaultLang: 'de' },
+          preloadLangs: true,
+        }),
+      ],
     }).compileComponents();
   });
 
@@ -18,6 +27,6 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, weddingwebsite');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Wir heiraten!');
   });
 });
