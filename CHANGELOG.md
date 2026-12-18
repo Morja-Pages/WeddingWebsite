@@ -23,5 +23,6 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 + Backend skeleton with Spring Boot 4.2 and Java 25, built with the Maven Wrapper
 + PostgreSQL 18 for local development via Docker Compose and for integration tests via Testcontainers
 + Dependabot for weekly dependency updates
++ Prettier for formatting all files except Java
 
 [Unreleased]: https://github.com/MorjaHome/WeddingWebsite/commits/develop
