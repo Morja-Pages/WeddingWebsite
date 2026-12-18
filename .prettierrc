@@ -1,11 +1,10 @@
 {
   "printWidth": 120,
-  "singleQuote": true,
   "overrides": [
     {
-      "files": "*.md",
+      "files": "*.ts",
       "options": {
-        "proseWrap": "always"
+        "singleQuote": true
       }
     },
     {
