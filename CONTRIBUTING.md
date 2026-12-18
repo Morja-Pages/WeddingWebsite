@@ -308,12 +308,16 @@ merge their own pull requests. Every change made by an agent is reviewed by the 
 
 Dependencies are kept up to date with [Dependabot](https://docs.github.com/en/code-security/dependabot), configured
 in [`.github/dependabot.yml`](.github/dependabot.yml). Every Tuesday night, Dependabot checks the Maven dependencies
-of the backend and the GitHub Actions and opens pull requests against `develop`:
+of the backend, the GitHub Actions and the repository-wide tools in the root `package.json` (e.g. Prettier) and opens
+pull requests against `develop`:
 
 - Minor and patch updates are grouped into one pull request per area.
 - Every major update gets its own pull request.
-- Commit messages and pull request titles use `build(deps)` for the backend and `ci(deps)` for GitHub Actions.
-- Branches are named `dependabot/backend/<update>` and `dependabot/ci/<update>`.
+- Commit messages and pull request titles use `build(deps)` for the backend, `build(deps-dev)` for the tools and
+  `ci(deps)` for GitHub Actions.
+- Branches are named `dependabot/backend/<update>`, `dependabot/tools/<update>` and `dependabot/ci/<update>`.
+- An update of Prettier can change the formatting, so the formatting check of the pull request fails. In this case,
+  the files are formatted with `npm run format` on the branch of the pull request.
 
 Security updates are opened as soon as a vulnerability is known, independent of the schedule.
 
