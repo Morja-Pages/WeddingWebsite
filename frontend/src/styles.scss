@@ -2,6 +2,9 @@
 @use "@angular/material" as mat;
 @use "./styles/theme-colors" as theme;
 
+// Georgia is installed on almost every device, so no web font has to be loaded until the final fonts are chosen
+$font-family: Georgia, serif;
+
 html {
   height: 100%;
   @include mat.theme(
@@ -10,16 +13,9 @@ html {
         primary: theme.$primary-palette,
         tertiary: theme.$tertiary-palette,
       ),
-      // Georgia is installed on almost every device, so no web font has to be loaded until the final fonts are chosen
       typography: (
-        plain-family: (
-          Georgia,
-          serif,
-        ),
-        brand-family: (
-          Georgia,
-          serif,
-        ),
+        plain-family: $font-family,
+        brand-family: $font-family,
       ),
       density: 0,
     )
