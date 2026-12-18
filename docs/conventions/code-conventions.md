@@ -48,8 +48,8 @@ IDE as you like, the tools ensure a consistent format in the repository.
 | Files | Tool | Configuration |
 |-------|------|---------------|
 | Java | [Spotless](https://github.com/diffplug/spotless) with the Eclipse formatter | [`backend/config/formatter/eclipse-java.xml`](../../backend/config/formatter/eclipse-java.xml) |
-| TypeScript, HTML, SCSS, JSON, YAML, Markdown | [Prettier](https://prettier.io/) | Prettier configuration of the frontend |
-| TypeScript (code quality) | [ESLint](https://eslint.org/) with `angular-eslint` | ESLint configuration of the frontend |
+| TypeScript, HTML, SCSS, JSON, YAML, Markdown | [Prettier](https://prettier.io/) | Prettier configuration in the root of the repository |
+| TypeScript (code quality, license header) | [ESLint](https://eslint.org/) with `angular-eslint` | ESLint configuration of the frontend |
 | All files (IDE settings) | [EditorConfig](https://editorconfig.org/) | [`.editorconfig`](../../.editorconfig) |
 
 The Eclipse formatter is used in the version pinned in [`backend/pom.xml`](../../backend/pom.xml). Its configuration
@@ -68,7 +68,7 @@ is run and the diff of the formatted code is reviewed.
 |------|------|-----------------|
 | Indentation | 4 spaces | Standard of the respective ecosystem (2 spaces) |
 | Continuation indent | 8 spaces | Standard of the respective ecosystem |
-| Line length | 120 characters | Prettier configuration, Markdown 120 characters |
+| Line length | 120 characters | 120 characters |
 | Line endings | LF | LF |
 | Encoding | UTF-8 | UTF-8 |
 
@@ -123,7 +123,7 @@ contain a license header.
   history. Authors are not listed in the individual files.
 - The year is the year the file was created. It may be updated to a range (e.g. `2026-2027`) when the file is
   changed, e.g. using the "Update copyright" option of IntelliJ IDEA. Updating it is not mandatory.
-- Spotless checks that every Java and TypeScript file contains the header.
+- Spotless checks that every Java file contains the header, ESLint checks it for every TypeScript file.
 
 ---
 

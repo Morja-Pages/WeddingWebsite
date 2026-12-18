@@ -11,7 +11,10 @@ The backend and the frontend are located in separate folders in the root of the 
 | Folder | Content |
 |--------|---------|
 | `backend/` | Spring Boot application, built with Maven → [ADR-0016](../adr/0016-use-maven-as-build-tool-of-backend.md) |
-| `frontend/` | Angular application |
+| `frontend/` | Angular application, built with the Angular CLI and npm → [ADR-0018](../adr/0018-use-npm-as-package-manager.md), [ADR-0019](../adr/0019-use-node-26-lts-for-frontend.md) |
+
+Tools that work on the whole repository, e.g. Prettier, are installed through a `package.json` in the root of the
+repository → [ADR-0020](../adr/0020-manage-repository-tools-in-root-package.md).
 
 ## Backend
 
