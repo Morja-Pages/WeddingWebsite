@@ -22,6 +22,6 @@ See [Contributing](CONTRIBUTING.md#changelog) for details.
 + Git ignore rules for IDE, operating system and local environment files
 + Backend skeleton with Spring Boot 4.2 and Java 25, built with the Maven Wrapper
 + PostgreSQL 18 for local development via Docker Compose and for integration tests via Testcontainers
-+ Dependabot for weekly updates of the backend dependencies and GitHub Actions
++ Dependabot for weekly dependency updates
 
 [Unreleased]: https://github.com/MorjaHome/WeddingWebsite/commits/develop
