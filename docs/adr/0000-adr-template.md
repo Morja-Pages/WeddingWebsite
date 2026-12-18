@@ -1,7 +1,7 @@
 ---
 status: draft
 date: YYYY-MM-DD
-decision-makers: {GitHub usernames of the decision makers, separated by commas}
+decision-makers: { GitHub usernames of the decision makers, separated by commas }
 ---
 
 <!--

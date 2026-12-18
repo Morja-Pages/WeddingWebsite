@@ -4,10 +4,10 @@
 
 Only the latest release receives security fixes.
 
-| Version | Supported |
-|---------|-----------|
+| Version        | Supported          |
+| -------------- | ------------------ |
 | Latest release | :white_check_mark: |
-| Older releases | :x: |
+| Older releases | :x:                |
 
 ## Reporting a Vulnerability
 

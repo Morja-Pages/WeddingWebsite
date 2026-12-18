@@ -22,7 +22,7 @@ extends the base legal notice. It is shown in the language it was written in.
 
 ### WW-LEGAL-002: Privacy Policy
 
-*Dependencies: [WW-LEGAL-003](#ww-legal-003-privacy-information-of-the-hosts)*
+_Dependencies: [WW-LEGAL-003](#ww-legal-003-privacy-information-of-the-hosts)_
 
 **Base Privacy Policy:** The website always shows a base privacy policy, which is maintained by the developers in the
 repository and translated into all languages of the user interface. It contains all information that can be given
@@ -45,17 +45,17 @@ data → [WW-CONTACT-004](contact.md#ww-contact-004-contact-form-for-the-hosts).
 
 ### WW-LEGAL-003: Privacy Information of the Hosts
 
-*Dependencies: [WW-RSVP-001](rsvp.md#ww-rsvp-001-rsvp-form), [WW-MEDIA-001](media.md#ww-media-001-upload-links)*
+_Dependencies: [WW-RSVP-001](rsvp.md#ww-rsvp-001-rsvp-form), [WW-MEDIA-001](media.md#ww-media-001-upload-links)_
 
 The hosts maintain the following information in the host area:
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| Name | Yes | The name of the person or persons responsible for the processing of personal data |
-| Address | Yes | The postal address of the responsible persons |
-| E-mail address | Yes | The e-mail address of the responsible persons |
-| Retention | No | Information on how long data is kept, e.g. "All data is deleted six months after the event." |
-| Further information | No | Additional information as free text |
+| Field               | Required | Description                                                                                  |
+| ------------------- | -------- | -------------------------------------------------------------------------------------------- |
+| Name                | Yes      | The name of the person or persons responsible for the processing of personal data            |
+| Address             | Yes      | The postal address of the responsible persons                                                |
+| E-mail address      | Yes      | The e-mail address of the responsible persons                                                |
+| Retention           | No       | Information on how long data is kept, e.g. "All data is deleted six months after the event." |
+| Further information | No       | Additional information as free text                                                          |
 
 **Prerequisite:** As long as not all required fields are filled, the RSVP form is not available and no upload link can
 be activated → [WW-RSVP-001](rsvp.md#ww-rsvp-001-rsvp-form), [WW-MEDIA-001](media.md#ww-media-001-upload-links).

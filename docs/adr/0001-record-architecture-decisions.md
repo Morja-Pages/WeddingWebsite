@@ -43,13 +43,13 @@ The following rules apply:
   [template](0000-adr-template.md).
 - A record has one of the following statuses:
 
-  | Status | Meaning |
-  |--------|---------|
-  | `draft` | The decision is being worked out, e.g. while the options are researched. The record can be changed freely |
-  | `proposed` | The record is complete and reviewed by the affected code owners. It must not be changed |
-  | `accepted` | The decision was accepted by the code owners and is valid |
-  | `rejected` | The decision was rejected by the code owners |
-  | `superseded by ADR-NNNN` | The decision was replaced by the decision of the referenced record |
+  | Status                   | Meaning                                                                                                   |
+  | ------------------------ | --------------------------------------------------------------------------------------------------------- |
+  | `draft`                  | The decision is being worked out, e.g. while the options are researched. The record can be changed freely |
+  | `proposed`               | The record is complete and reviewed by the affected code owners. It must not be changed                   |
+  | `accepted`               | The decision was accepted by the code owners and is valid                                                 |
+  | `rejected`               | The decision was rejected by the code owners                                                              |
+  | `superseded by ADR-NNNN` | The decision was replaced by the decision of the referenced record                                        |
 
 - A record follows this workflow:
   1. Whoever faces an architecture decision creates a record with the status `draft`. The record can be merged and
@@ -62,14 +62,15 @@ The following rules apply:
      again.
 - Only the following status transitions are allowed:
 
-  | From | To | By |
-  |------|----|----|
-  | `draft` | `proposed` | Author |
-  | `proposed` | `accepted` or `rejected` | Code owners of the affected areas |
-  | `rejected` | `draft` | Author |
+  | From       | To                       | By                                                             |
+  | ---------- | ------------------------ | -------------------------------------------------------------- |
+  | `draft`    | `proposed`               | Author                                                         |
+  | `proposed` | `accepted` or `rejected` | Code owners of the affected areas                              |
+  | `rejected` | `draft`                  | Author                                                         |
   | `accepted` | `superseded by ADR-NNNN` | Author of the superseding record, once that record is accepted |
 
   `superseded by ADR-NNNN` is a final status.
+
 - A decision is never dropped without a new record. If a decision is no longer valid, e.g. because the affected
   feature is removed, a new record documents this and supersedes the old one.
 - The decision makers are listed with their GitHub usernames, so it is clear who made a decision.

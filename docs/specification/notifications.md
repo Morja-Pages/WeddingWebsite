@@ -9,9 +9,9 @@ host configures the channels, the recipients and how often notifications are sen
 
 The website supports two notification channels:
 
-| Channel | Recipients |
-|---------|------------|
-| E-mail | A list of e-mail addresses |
+| Channel | Recipients                 |
+| ------- | -------------------------- |
+| E-mail  | A list of e-mail addresses |
 | Discord | A list of Discord webhooks |
 
 **Activation:** A channel is used if its list contains at least one entry. An empty list means that the channel is
@@ -56,16 +56,16 @@ Notifications are written in the language configured by the host →
 
 ### WW-NOTIFY-003: Events and Frequency
 
-*Dependencies: [WW-NOTIFY-004](#ww-notify-004-summaries), [WW-NOTIFY-005](#ww-notify-005-alert-channel)*
+_Dependencies: [WW-NOTIFY-004](#ww-notify-004-summaries), [WW-NOTIFY-005](#ww-notify-005-alert-channel)_
 
 For each channel, the host defines how often the following events are notified →
 [WW-SET-002](settings.md#ww-set-002-host-settings):
 
-| Event | Available frequencies |
-|-------|-----------------------|
+| Event                                                                                                                                       | Available frequencies                    |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
 | New and changed responses → [WW-RSVP-005](rsvp.md#ww-rsvp-005-submitting-a-response), [WW-RSVP-006](rsvp.md#ww-rsvp-006-editing-a-response) | Off, immediately, daily, weekly, monthly |
-| Uploaded media → [WW-MEDIA-002](media.md#ww-media-002-upload-page) | Off, daily, weekly, monthly |
-| General requests to the hosts → [WW-CONTACT-004](contact.md#ww-contact-004-contact-form-for-the-hosts) | Off, immediately, daily, weekly, monthly |
+| Uploaded media → [WW-MEDIA-002](media.md#ww-media-002-upload-page)                                                                          | Off, daily, weekly, monthly              |
+| General requests to the hosts → [WW-CONTACT-004](contact.md#ww-contact-004-contact-form-for-the-hosts)                                      | Off, immediately, daily, weekly, monthly |
 
 - **Immediately:** A notification is sent for every single event.
 - **Daily, weekly, monthly:** A summary of all events of the period is sent →
@@ -121,8 +121,8 @@ that nothing new has happened, so that it is clear that the notifications are wo
 
 ### WW-NOTIFY-005: Alert Channel
 
-*Dependencies: [WW-NOTIFY-001](#ww-notify-001-notification-channels),
-[WW-MEDIA-001](media.md#ww-media-001-upload-links)*
+_Dependencies: [WW-NOTIFY-001](#ww-notify-001-notification-channels),
+[WW-MEDIA-001](media.md#ww-media-001-upload-links)_
 
 Alerts are events that require the attention of the hosts. They are notified via a separate alert channel,
 independent of the other recipients and settings.
@@ -153,7 +153,7 @@ names the reason. If only active upload links prevent the removal, the message o
 
 ### WW-NOTIFY-006: Delivery and Failures
 
-*Dependencies: [WW-NOTIFY-001](#ww-notify-001-notification-channels)*
+_Dependencies: [WW-NOTIFY-001](#ww-notify-001-notification-channels)_
 
 **Scope:** This requirement also applies to the confirmation e-mails sent to users →
 [WW-RSVP-005](rsvp.md#ww-rsvp-005-submitting-a-response). They are only listed in the host area, which is protected,

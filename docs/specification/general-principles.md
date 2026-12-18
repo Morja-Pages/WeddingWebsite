@@ -7,11 +7,11 @@ needs a different behavior, the principle itself is changed.
 
 **Roles:**
 
-| Role | Description |
-|------|-------------|
-| User | Uses the public part of the website without an account. Users are not identified. |
-| Host | Organizes the event, e.g. the couple, logs in to the host area and maintains the content and settings of the website. |
-| Operator | Runs the website on a server and configures it outside of the host area. |
+| Role     | Description                                                                                                           |
+| -------- | --------------------------------------------------------------------------------------------------------------------- |
+| User     | Uses the public part of the website without an account. Users are not identified.                                     |
+| Host     | Organizes the event, e.g. the couple, logs in to the host area and maintains the content and settings of the website. |
+| Operator | Runs the website on a server and configures it outside of the host area.                                              |
 
 **No User Accounts:** Users never need an account or a personal code. Functions that would require identifying a
 user (e.g. reserving a wish list item) are not offered. Access to a specific response is only possible via its
@@ -87,24 +87,24 @@ backups of the server are outside the scope of the application.
 **Shared UI Texts:** The following texts appear in several places and are identical in all occurrences. Users are
 addressed informally ("du" in German). Placeholders are written in braces, buttons in italics.
 
-| Context | German | English |
-|---------|--------|---------|
-| Page not found, invalid link | Diese Seite gibt es leider nicht. · *Zur Startseite* | Unfortunately, this page does not exist. · *To the landing page* |
-| Unexpected error | Etwas ist schiefgelaufen. Bitte versuche es später erneut. | Something went wrong. Please try again later. |
-| Required field not filled | Bitte fülle dieses Feld aus. | Please fill in this field. |
-| Invalid e-mail address | Bitte gib eine gültige E-Mail-Adresse ein. | Please enter a valid e-mail address. |
-| Too many requests | Zu viele Anfragen. Bitte versuche es in ein paar Minuten erneut. | Too many requests. Please try again in a few minutes. |
-| Saved | Gespeichert. | Saved. |
-| Confirm deletion | Möchtest du „{name}“ wirklich löschen? Das kann nicht rückgängig gemacht werden. · *Löschen* · *Abbrechen* | Do you really want to delete "{name}"? This cannot be undone. · *Delete* · *Cancel* |
-| Unsaved changes | Du hast ungespeicherte Änderungen. Möchtest du die Seite trotzdem verlassen? | You have unsaved changes. Do you want to leave the page anyway? |
-| Response deadline passed | Die Frist für Rückmeldungen ist abgelaufen. Für Änderungen wende dich bitte über das Kontaktformular an die Hosts. · *Hosts kontaktieren* | The response deadline has passed. Please contact the hosts via the contact form for changes. · *Contact the hosts* |
-| RSVP not available yet | Rückmeldungen sind noch nicht möglich. | Responses are not possible yet. |
-| Upload link deactivated | Uploads sind gerade nicht möglich. | Uploads are currently not possible. |
-| Gallery link deactivated | Die Galerie ist noch nicht verfügbar. | The gallery is not available yet. |
-| Website being set up | Diese Seite wird gerade eingerichtet. | This website is being set up. |
-| New version | Es gibt eine neue Version dieser Seite. Bitte lade sie neu. · *Neu laden* | A new version of this website is available. Please reload it. · *Reload* |
-| External link | Du verlässt diese Seite und gehst zu {domain}. · *Weiter* · *Abbrechen* | You are leaving this website and going to {domain}. · *Continue* · *Cancel* |
-| Session expiring (host area) | Du wirst in {minutes} Minuten abgemeldet. · *Angemeldet bleiben* | You will be logged out in {minutes} minutes. · *Stay logged in* |
+| Context                      | German                                                                                                                                    | English                                                                                                            |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Page not found, invalid link | Diese Seite gibt es leider nicht. · _Zur Startseite_                                                                                      | Unfortunately, this page does not exist. · _To the landing page_                                                   |
+| Unexpected error             | Etwas ist schiefgelaufen. Bitte versuche es später erneut.                                                                                | Something went wrong. Please try again later.                                                                      |
+| Required field not filled    | Bitte fülle dieses Feld aus.                                                                                                              | Please fill in this field.                                                                                         |
+| Invalid e-mail address       | Bitte gib eine gültige E-Mail-Adresse ein.                                                                                                | Please enter a valid e-mail address.                                                                               |
+| Too many requests            | Zu viele Anfragen. Bitte versuche es in ein paar Minuten erneut.                                                                          | Too many requests. Please try again in a few minutes.                                                              |
+| Saved                        | Gespeichert.                                                                                                                              | Saved.                                                                                                             |
+| Confirm deletion             | Möchtest du „{name}“ wirklich löschen? Das kann nicht rückgängig gemacht werden. · _Löschen_ · _Abbrechen_                                | Do you really want to delete "{name}"? This cannot be undone. · _Delete_ · _Cancel_                                |
+| Unsaved changes              | Du hast ungespeicherte Änderungen. Möchtest du die Seite trotzdem verlassen?                                                              | You have unsaved changes. Do you want to leave the page anyway?                                                    |
+| Response deadline passed     | Die Frist für Rückmeldungen ist abgelaufen. Für Änderungen wende dich bitte über das Kontaktformular an die Hosts. · _Hosts kontaktieren_ | The response deadline has passed. Please contact the hosts via the contact form for changes. · _Contact the hosts_ |
+| RSVP not available yet       | Rückmeldungen sind noch nicht möglich.                                                                                                    | Responses are not possible yet.                                                                                    |
+| Upload link deactivated      | Uploads sind gerade nicht möglich.                                                                                                        | Uploads are currently not possible.                                                                                |
+| Gallery link deactivated     | Die Galerie ist noch nicht verfügbar.                                                                                                     | The gallery is not available yet.                                                                                  |
+| Website being set up         | Diese Seite wird gerade eingerichtet.                                                                                                     | This website is being set up.                                                                                      |
+| New version                  | Es gibt eine neue Version dieser Seite. Bitte lade sie neu. · _Neu laden_                                                                 | A new version of this website is available. Please reload it. · _Reload_                                           |
+| External link                | Du verlässt diese Seite und gehst zu {domain}. · _Weiter_ · _Abbrechen_                                                                   | You are leaving this website and going to {domain}. · _Continue_ · _Cancel_                                        |
+| Session expiring (host area) | Du wirst in {minutes} Minuten abgemeldet. · _Angemeldet bleiben_                                                                          | You will be logged out in {minutes} minutes. · _Stay logged in_                                                    |
 
 ---
 
@@ -234,12 +234,12 @@ Open points have to be resolved before the affected requirements are implemented
 ### Spec To Dos
 
 | Topic | Status |
-|-------|--------|
+| ----- | ------ |
 
 ### External To Dos
 
-| Topic | Status |
-|-------|--------|
+| Topic                                                                                                                                                                   | Status     |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | Move `.well-known/security.txt` into the public folder of the frontend, so that it is delivered by the website, when the frontend skeleton is created (WW-CONTACT-003). | To be done |
 
 ---
@@ -248,24 +248,24 @@ Open points have to be resolved before the affected requirements are implemented
 
 Ideas that may be specified and implemented later. They are not part of the current target state.
 
-| Idea | Description |
-|------|-------------|
-| Regular expressions for text questions | The host defines a regular expression and an error message that the answer to a text question has to match (WW-RSVP-003). |
-| User management | Hosts manage host accounts themselves with roles (e.g. owner and host), invitation links and links to reset passwords (WW-HOST-001). |
-| External user management | Host accounts are managed by an external identity provider, e.g. via OpenID Connect, so that the website does not store passwords (WW-HOST-001). |
-| Two-factor authentication | Hosts confirm their login with a second factor, e.g. an authenticator app (WW-HOST-001). |
-| Archiving events | Past events and their data can be archived (WW-HOST-004). |
-| Change log | The host area records which host changed what and when. |
-| Drafts of the landing page | Changes of the landing page can be saved as a draft and published later (WW-LAND-006). |
-| Further content block types | Additional block types for the landing page, e.g. for a dress code or accommodation (WW-LAND-002). |
-| Selectable themes | A component library that supports several themes, from which the hosts can choose (WW-LAND-001). |
-| Categories for the wish list | Wish list items can be grouped into categories (WW-WISH-002). |
-| Categories for the FAQ | FAQ entries can be grouped into categories (WW-FAQ-001). |
-| Verification of external links | External links are checked for safety by a service when they are saved and regularly afterwards. Links that could not be verified are opened only after a warning (General Principles: External Links). |
-| Embedded map with consent | The location block shows an embedded map of a third party, which is only loaded after the user agreed to it, e.g. via a "Load map" button. The consent is stored in the browser and can be withdrawn. Requires an exception from the principle No Tracking. Alternative to "Static map image", only one of the two is implemented; which one has to be decided (WW-LAND-004). |
-| Static map image | When the hosts save the location block, the website generates a static map image of the address once, e.g. from OpenStreetMap with attribution, and delivers it itself, so that no data of users is transferred to third parties. Alternative to "Embedded map with consent", only one of the two is implemented; which one has to be decided (WW-LAND-004). |
-| Operator area | A protected area in which the operator administers the installation, e.g. the host accounts and the operator settings, instead of using commands and environment variables (WW-HOST-001, WW-SET-001). |
-| Backups | The website creates backups of its data (database and files) and can restore them, e.g. as an archive that the operator downloads. |
-| Technical users | The operator creates technical users with which other websites use the API of the host area, e.g. to show the responses or the statistics in another application. The public API can already be used without login. The operator passes the access data to the operator of the other website. Once implemented, an incompatible change of the API is also a breaking change of the website. |
-| Activity chart | The activity statistics are additionally shown as a chart (WW-HOST-007). |
-| Contact service of the developers | A central service operated by the developers receives the messages of the contact pages of all installations and transmits them to GitHub, so that operators no longer need their own access to GitHub (WW-CONTACT-002). |
+| Idea                                   | Description                                                                                                                                                                                                                                                                                                                                                                                 |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Regular expressions for text questions | The host defines a regular expression and an error message that the answer to a text question has to match (WW-RSVP-003).                                                                                                                                                                                                                                                                   |
+| User management                        | Hosts manage host accounts themselves with roles (e.g. owner and host), invitation links and links to reset passwords (WW-HOST-001).                                                                                                                                                                                                                                                        |
+| External user management               | Host accounts are managed by an external identity provider, e.g. via OpenID Connect, so that the website does not store passwords (WW-HOST-001).                                                                                                                                                                                                                                            |
+| Two-factor authentication              | Hosts confirm their login with a second factor, e.g. an authenticator app (WW-HOST-001).                                                                                                                                                                                                                                                                                                    |
+| Archiving events                       | Past events and their data can be archived (WW-HOST-004).                                                                                                                                                                                                                                                                                                                                   |
+| Change log                             | The host area records which host changed what and when.                                                                                                                                                                                                                                                                                                                                     |
+| Drafts of the landing page             | Changes of the landing page can be saved as a draft and published later (WW-LAND-006).                                                                                                                                                                                                                                                                                                      |
+| Further content block types            | Additional block types for the landing page, e.g. for a dress code or accommodation (WW-LAND-002).                                                                                                                                                                                                                                                                                          |
+| Selectable themes                      | A component library that supports several themes, from which the hosts can choose (WW-LAND-001).                                                                                                                                                                                                                                                                                            |
+| Categories for the wish list           | Wish list items can be grouped into categories (WW-WISH-002).                                                                                                                                                                                                                                                                                                                               |
+| Categories for the FAQ                 | FAQ entries can be grouped into categories (WW-FAQ-001).                                                                                                                                                                                                                                                                                                                                    |
+| Verification of external links         | External links are checked for safety by a service when they are saved and regularly afterwards. Links that could not be verified are opened only after a warning (General Principles: External Links).                                                                                                                                                                                     |
+| Embedded map with consent              | The location block shows an embedded map of a third party, which is only loaded after the user agreed to it, e.g. via a "Load map" button. The consent is stored in the browser and can be withdrawn. Requires an exception from the principle No Tracking. Alternative to "Static map image", only one of the two is implemented; which one has to be decided (WW-LAND-004).               |
+| Static map image                       | When the hosts save the location block, the website generates a static map image of the address once, e.g. from OpenStreetMap with attribution, and delivers it itself, so that no data of users is transferred to third parties. Alternative to "Embedded map with consent", only one of the two is implemented; which one has to be decided (WW-LAND-004).                                |
+| Operator area                          | A protected area in which the operator administers the installation, e.g. the host accounts and the operator settings, instead of using commands and environment variables (WW-HOST-001, WW-SET-001).                                                                                                                                                                                       |
+| Backups                                | The website creates backups of its data (database and files) and can restore them, e.g. as an archive that the operator downloads.                                                                                                                                                                                                                                                          |
+| Technical users                        | The operator creates technical users with which other websites use the API of the host area, e.g. to show the responses or the statistics in another application. The public API can already be used without login. The operator passes the access data to the operator of the other website. Once implemented, an incompatible change of the API is also a breaking change of the website. |
+| Activity chart                         | The activity statistics are additionally shown as a chart (WW-HOST-007).                                                                                                                                                                                                                                                                                                                    |
+| Contact service of the developers      | A central service operated by the developers receives the messages of the contact pages of all installations and transmits them to GitHub, so that operators no longer need their own access to GitHub (WW-CONTACT-002).                                                                                                                                                                    |

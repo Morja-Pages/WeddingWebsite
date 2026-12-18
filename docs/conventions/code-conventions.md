@@ -7,21 +7,21 @@ these conventions. Formatting is not part of this document, as it is enforced by
 Conventions for branches, commit messages, pull requests and the changelog are defined in
 [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
-| Table of Contents |
-|:------------------|
-| [General](#general) |
-| [Formatting](#formatting) |
-| [License Header](#license-header) |
-| [Naming](#naming) |
-| [Comments and Documentation](#comments-and-documentation) |
-| [Error Handling](#error-handling) |
-| [Backend (Java / Spring Boot)](#backend-java--spring-boot) |
+| Table of Contents                                                |
+| :--------------------------------------------------------------- |
+| [General](#general)                                              |
+| [Formatting](#formatting)                                        |
+| [License Header](#license-header)                                |
+| [Naming](#naming)                                                |
+| [Comments and Documentation](#comments-and-documentation)        |
+| [Error Handling](#error-handling)                                |
+| [Backend (Java / Spring Boot)](#backend-java--spring-boot)       |
 | [Frontend (Angular / TypeScript)](#frontend-angular--typescript) |
-| [Database and Migrations](#database-and-migrations) |
-| [API](#api) |
-| [Testing](#testing) |
-| [Logging](#logging) |
-| [Security](#security) |
+| [Database and Migrations](#database-and-migrations)              |
+| [API](#api)                                                      |
+| [Testing](#testing)                                              |
+| [Logging](#logging)                                              |
+| [Security](#security)                                            |
 
 ---
 
@@ -45,12 +45,12 @@ IDE as you like, the tools ensure a consistent format in the repository.
 > (release `v0.1.0`). Until then, this section describes the target state. The [`.editorconfig`](../../.editorconfig)
 > is already available.
 
-| Files | Tool | Configuration |
-|-------|------|---------------|
-| Java | [Spotless](https://github.com/diffplug/spotless) with the Eclipse formatter | [`backend/config/formatter/eclipse-java.xml`](../../backend/config/formatter/eclipse-java.xml) |
-| TypeScript, HTML, SCSS, JSON, YAML, Markdown | [Prettier](https://prettier.io/) | Prettier configuration in the root of the repository |
-| TypeScript (code quality, license header) | [ESLint](https://eslint.org/) with `angular-eslint` | ESLint configuration of the frontend |
-| All files (IDE settings) | [EditorConfig](https://editorconfig.org/) | [`.editorconfig`](../../.editorconfig) |
+| Files                                        | Tool                                                                        | Configuration                                                                                  |
+| -------------------------------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Java                                         | [Spotless](https://github.com/diffplug/spotless) with the Eclipse formatter | [`backend/config/formatter/eclipse-java.xml`](../../backend/config/formatter/eclipse-java.xml) |
+| TypeScript, HTML, SCSS, JSON, YAML, Markdown | [Prettier](https://prettier.io/)                                            | Prettier configuration in the root of the repository                                           |
+| TypeScript (code quality, license header)    | [ESLint](https://eslint.org/) with `angular-eslint`                         | ESLint configuration of the frontend                                                           |
+| All files (IDE settings)                     | [EditorConfig](https://editorconfig.org/)                                   | [`.editorconfig`](../../.editorconfig)                                                         |
 
 The Eclipse formatter is used in the version pinned in [`backend/pom.xml`](../../backend/pom.xml). Its configuration
 only contains the deviations from the defaults that Spotless uses. When the version is changed, `./mvnw spotless:apply`
@@ -64,13 +64,13 @@ is run and the diff of the formatted code is reviewed.
 
 ### Rules
 
-| Rule | Java | All other files |
-|------|------|-----------------|
-| Indentation | 4 spaces | Standard of the respective ecosystem (2 spaces) |
-| Continuation indent | 8 spaces | Standard of the respective ecosystem |
-| Line length | 120 characters | 120 characters |
-| Line endings | LF | LF |
-| Encoding | UTF-8 | UTF-8 |
+| Rule                | Java           | All other files                                 |
+| ------------------- | -------------- | ----------------------------------------------- |
+| Indentation         | 4 spaces       | Standard of the respective ecosystem (2 spaces) |
+| Continuation indent | 8 spaces       | Standard of the respective ecosystem            |
+| Line length         | 120 characters | 120 characters                                  |
+| Line endings        | LF             | LF                                              |
+| Encoding            | UTF-8          | UTF-8                                           |
 
 - Files contain spaces only, no tab characters. The tab key can still be used, the IDE inserts spaces.
 - Braces are placed at the end of the line. `if`, `else`, `for`, `while` and `do` always use braces.
@@ -131,14 +131,14 @@ contain a license header.
 
 ### Java
 
-| Element | Convention | Example |
-|---------|------------|---------|
-| Packages | lowercase | `de.morjahome.weddingwebsite.rsvp` |
-| Classes, interfaces, records, enums | `PascalCase`, nouns | `RsvpService`, `FaqEntry` |
-| Methods | `camelCase`, verbs | `submitResponse()` |
-| Fields, parameters, local variables (also if `final`) | `camelCase` | `guestCount` |
-| Constants (`static final`) | `UPPER_SNAKE_CASE` | `MAX_FILE_SIZE`, `LOGGER` |
-| Enum constants | `UPPER_SNAKE_CASE` | `SINGLE_CHOICE` |
+| Element                                               | Convention          | Example                            |
+| ----------------------------------------------------- | ------------------- | ---------------------------------- |
+| Packages                                              | lowercase           | `de.morjahome.weddingwebsite.rsvp` |
+| Classes, interfaces, records, enums                   | `PascalCase`, nouns | `RsvpService`, `FaqEntry`          |
+| Methods                                               | `camelCase`, verbs  | `submitResponse()`                 |
+| Fields, parameters, local variables (also if `final`) | `camelCase`         | `guestCount`                       |
+| Constants (`static final`)                            | `UPPER_SNAKE_CASE`  | `MAX_FILE_SIZE`, `LOGGER`          |
+| Enum constants                                        | `UPPER_SNAKE_CASE`  | `SINGLE_CHOICE`                    |
 
 - **Enums** have singular names (`QuestionType`, not `QuestionTypes`), as a variable of the type holds one value.
 - **Interfaces** have no `I` prefix. Classes are not suffixed with `Impl` if there is only one implementation.
@@ -353,24 +353,24 @@ Migrations are managed with [Flyway](https://documentation.red-gate.com/flyway).
 
 ### Methods and Status Codes
 
-| Method | Meaning | Success |
-|--------|---------|---------|
-| `GET` | Read | `200 OK` |
-| `POST` | Create | `201 Created` with a `Location` header |
-| `PUT` | Replace the complete resource | `200 OK` |
-| `PATCH` | Change single fields ([JSON Merge Patch](https://www.rfc-editor.org/rfc/rfc7396)): missing fields stay unchanged, `null` clears a field | `200 OK` |
-| `DELETE` | Delete | `204 No Content` |
+| Method   | Meaning                                                                                                                                 | Success                                |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| `GET`    | Read                                                                                                                                    | `200 OK`                               |
+| `POST`   | Create                                                                                                                                  | `201 Created` with a `Location` header |
+| `PUT`    | Replace the complete resource                                                                                                           | `200 OK`                               |
+| `PATCH`  | Change single fields ([JSON Merge Patch](https://www.rfc-editor.org/rfc/rfc7396)): missing fields stay unchanged, `null` clears a field | `200 OK`                               |
+| `DELETE` | Delete                                                                                                                                  | `204 No Content`                       |
 
-| Status | Used for |
-|--------|----------|
-| `400 Bad Request` | Validation errors |
-| `401 Unauthorized` | Not logged in |
-| `403 Forbidden` | Logged in, but not permitted |
-| `404 Not Found` | Resource does not exist, or a token is invalid |
-| `409 Conflict` | Conflict with the current state |
-| `413 Payload Too Large` | Upload too large |
-| `429 Too Many Requests` | Rate limit exceeded |
-| `500 Internal Server Error` | Unexpected errors |
+| Status                      | Used for                                       |
+| --------------------------- | ---------------------------------------------- |
+| `400 Bad Request`           | Validation errors                              |
+| `401 Unauthorized`          | Not logged in                                  |
+| `403 Forbidden`             | Logged in, but not permitted                   |
+| `404 Not Found`             | Resource does not exist, or a token is invalid |
+| `409 Conflict`              | Conflict with the current state                |
+| `413 Payload Too Large`     | Upload too large                               |
+| `429 Too Many Requests`     | Rate limit exceeded                            |
+| `500 Internal Server Error` | Unexpected errors                              |
 
 ### Data Format
 
@@ -408,14 +408,14 @@ endpoints, methods and headers. These endpoints are excluded from the convention
 All tests run in the IDE and in the CI without additional infrastructure. Integration and end-to-end tests only
 require Docker.
 
-| Type | Scope | Tools |
-|------|-------|-------|
-| Unit tests | A single class, dependencies replaced by mocks | JUnit 5, Mockito, AssertJ |
-| Slice tests | One layer with Spring, e.g. controllers with `@WebMvcTest` | Spring Test, MockMvc |
-| Integration tests | Several layers with a real database and storage | `@SpringBootTest`, Testcontainers, GreenMail, WireMock, Awaitility |
-| Architecture tests | Structure rules of the [backend](#structure) | ArchUnit |
-| Frontend unit tests | Components and services | Test runner of the Angular CLI |
-| End-to-end tests | Central user flows in the browser (submitting a response, host login, uploading media) | Playwright |
+| Type                | Scope                                                                                  | Tools                                                              |
+| ------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Unit tests          | A single class, dependencies replaced by mocks                                         | JUnit 5, Mockito, AssertJ                                          |
+| Slice tests         | One layer with Spring, e.g. controllers with `@WebMvcTest`                             | Spring Test, MockMvc                                               |
+| Integration tests   | Several layers with a real database and storage                                        | `@SpringBootTest`, Testcontainers, GreenMail, WireMock, Awaitility |
+| Architecture tests  | Structure rules of the [backend](#structure)                                           | ArchUnit                                                           |
+| Frontend unit tests | Components and services                                                                | Test runner of the Angular CLI                                     |
+| End-to-end tests    | Central user flows in the browser (submitting a response, host login, uploading media) | Playwright                                                         |
 
 ### Naming of Tests
 
@@ -449,10 +449,10 @@ cases that cannot reasonably be tested automatically are excluded. The exception
 The test coverage is measured and shown in every pull request. It is a target, not a requirement that blocks a
 merge.
 
-| Area | Target (line coverage) |
-|------|------------------------|
-| Backend | 80 % |
-| Frontend | 70 % |
+| Area     | Target (line coverage) |
+| -------- | ---------------------- |
+| Backend  | 80 %                   |
+| Frontend | 70 %                   |
 
 The coverage includes all code for now. Once the target is enforced, generated code (e.g. the API client),
 configuration classes, DTOs without logic and the application's main class are excluded.
@@ -465,12 +465,12 @@ configuration classes, DTOs without logic and the application's main class are e
 - Messages use placeholders instead of concatenation: `LOGGER.info("Response {} received", id)`.
 - Log levels:
 
-  | Level | Used for |
-  |-------|----------|
-  | `ERROR` | Someone has to take action |
-  | `WARN` | Unexpected, but handled |
-  | `INFO` | Important business events, e.g. a response was received, an upload completed, a host logged in |
-  | `DEBUG` | Details for development |
+  | Level   | Used for                                                                                       |
+  | ------- | ---------------------------------------------------------------------------------------------- |
+  | `ERROR` | Someone has to take action                                                                     |
+  | `WARN`  | Unexpected, but handled                                                                        |
+  | `INFO`  | Important business events, e.g. a response was received, an upload completed, a host logged in |
+  | `DEBUG` | Details for development                                                                        |
 
 - **Logs never contain personal data** such as names, e-mail addresses, answers or file names of guests. Log IDs
   instead. Tokens, passwords and other secrets are never logged.

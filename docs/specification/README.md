@@ -12,21 +12,21 @@ architecture looks the way it does is documented in the [architecture decision r
 
 ## Structure
 
-| File | Content | Requirement IDs |
-|------|---------|-----------------|
-| [Glossary](glossary.md) | Definitions of the terms used in this specification | – |
-| [General Principles](general-principles.md) | Rules that apply to the whole application, reference flows, open points and extension potential | – |
-| [RSVP](rsvp.md) | Responding to the invitation and managing the questions and responses | `WW-RSVP-NNN` |
-| [Notifications](notifications.md) | Notifying the hosts about events via e-mail and Discord | `WW-NOTIFY-NNN` |
-| [Landing Page](landing-page.md) | Start page of the public website with its header and content blocks | `WW-LAND-NNN` |
-| [Wish List](wishlist.md) | Gift ideas for inspiration | `WW-WISH-NNN` |
-| [FAQ](faq.md) | Frequently asked questions | `WW-FAQ-NNN` |
-| [Contact](contact.md) | Contact to the developers and to the hosts, and `security.txt` | `WW-CONTACT-NNN` |
-| [Legal](legal.md) | Legal notice, privacy policy, storage notice and accessibility statement | `WW-LEGAL-NNN` |
-| [Page Structure](page-structure.md) | Layout, menu, link pages, contact overview and error pages | `WW-PAGE-NNN` |
-| [Host Area](host-area.md) | Access, events, structure and dashboard of the host area | `WW-HOST-NNN` |
-| [Media](media.md) | Uploading, scanning, releasing and managing photos and videos | `WW-MEDIA-NNN` |
-| [Settings](settings.md) | All settings of the operator and the hosts with their default and allowed values | `WW-SET-NNN` |
+| File                                        | Content                                                                                         | Requirement IDs  |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------- | ---------------- |
+| [Glossary](glossary.md)                     | Definitions of the terms used in this specification                                             | –                |
+| [General Principles](general-principles.md) | Rules that apply to the whole application, reference flows, open points and extension potential | –                |
+| [RSVP](rsvp.md)                             | Responding to the invitation and managing the questions and responses                           | `WW-RSVP-NNN`    |
+| [Notifications](notifications.md)           | Notifying the hosts about events via e-mail and Discord                                         | `WW-NOTIFY-NNN`  |
+| [Landing Page](landing-page.md)             | Start page of the public website with its header and content blocks                             | `WW-LAND-NNN`    |
+| [Wish List](wishlist.md)                    | Gift ideas for inspiration                                                                      | `WW-WISH-NNN`    |
+| [FAQ](faq.md)                               | Frequently asked questions                                                                      | `WW-FAQ-NNN`     |
+| [Contact](contact.md)                       | Contact to the developers and to the hosts, and `security.txt`                                  | `WW-CONTACT-NNN` |
+| [Legal](legal.md)                           | Legal notice, privacy policy, storage notice and accessibility statement                        | `WW-LEGAL-NNN`   |
+| [Page Structure](page-structure.md)         | Layout, menu, link pages, contact overview and error pages                                      | `WW-PAGE-NNN`    |
+| [Host Area](host-area.md)                   | Access, events, structure and dashboard of the host area                                        | `WW-HOST-NNN`    |
+| [Media](media.md)                           | Uploading, scanning, releasing and managing photos and videos                                   | `WW-MEDIA-NNN`   |
+| [Settings](settings.md)                     | All settings of the operator and the hosts with their default and allowed values                | `WW-SET-NNN`     |
 
 ## Reading the Specification
 

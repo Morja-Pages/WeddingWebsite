@@ -7,7 +7,7 @@ The FAQ answers frequently asked questions of users. It belongs to the event →
 
 ### WW-FAQ-001: FAQ
 
-*Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events)*
+_Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events)_
 
 **Entries:** An FAQ entry consists of a question and an answer. The answer is formatted text, e.g. with lists and
 links. Links are opened as described in the [general principles](general-principles.md#principles) (External
@@ -23,7 +23,7 @@ navigation. If the page is opened directly, a notice is shown that there are no 
 
 ### WW-FAQ-002: Managing the FAQ
 
-*Dependencies: [WW-FAQ-001](#ww-faq-001-faq)*
+_Dependencies: [WW-FAQ-001](#ww-faq-001-faq)_
 
 The hosts manage the FAQ of the current event in the host area: they create, change, reorder, show, hide and delete
 entries. Hidden entries are not shown to users.

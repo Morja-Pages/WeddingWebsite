@@ -11,17 +11,17 @@ Questions and responses always belong to exactly one event → [WW-HOST-004](hos
 
 ### WW-RSVP-001: RSVP Form
 
-*Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions), [WW-RSVP-007](#ww-rsvp-007-response-deadline)*
+_Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions), [WW-RSVP-007](#ww-rsvp-007-response-deadline)_
 
 The RSVP form is part of the public website and can be used by every user without login. It always refers to the
 current event → [WW-HOST-004](host-area.md#ww-host-004-events).
 
 **Fields:**
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| Guests | Yes | All guests the response covers, at least one. For each guest, the name is entered and it is marked whether the guest attends. |
-| E-mail address | No | One e-mail address for the whole response. If provided, a confirmation with the edit link is sent to it → [WW-RSVP-005](#ww-rsvp-005-submitting-a-response). The field is only shown if a mail server is configured → [WW-NOTIFY-001](notifications.md#ww-notify-001-notification-channels) |
+| Field          | Required | Description                                                                                                                                                                                                                                                                                 |
+| -------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Guests         | Yes      | All guests the response covers, at least one. For each guest, the name is entered and it is marked whether the guest attends.                                                                                                                                                               |
+| E-mail address | No       | One e-mail address for the whole response. If provided, a confirmation with the edit link is sent to it → [WW-RSVP-005](#ww-rsvp-005-submitting-a-response). The field is only shown if a mail server is configured → [WW-NOTIFY-001](notifications.md#ww-notify-001-notification-channels) |
 
 There is no maximum number of guests per response.
 
@@ -46,24 +46,24 @@ responses are not possible yet.
 
 ### WW-RSVP-002: Configurable Questions
 
-*Dependencies: [WW-RSVP-003](#ww-rsvp-003-question-types), [WW-RSVP-004](#ww-rsvp-004-dependent-questions)*
+_Dependencies: [WW-RSVP-003](#ww-rsvp-003-question-types), [WW-RSVP-004](#ww-rsvp-004-dependent-questions)_
 
 The hosts define additional questions for the RSVP form. Questions belong to the event they were created for. A new
 event starts without questions → [WW-HOST-004](host-area.md#ww-host-004-events).
 
 A question has the following properties:
 
-| Property | Description |
-|----------|-------------|
-| Text | The question as shown in the form |
-| Question Type | The kind of answer and its limits → [WW-RSVP-003](#ww-rsvp-003-question-types) |
-| Options | The predefined answers in a defined order, only for the types single choice and multiple choice |
-| Scope | Whether the question is answered once per guest or once per response |
-| Asked for | Whether the question is asked for attending guests, for guests not attending, or for both |
-| Condition | Optionally, the answer of another question the question depends on → [WW-RSVP-004](#ww-rsvp-004-dependent-questions) |
-| Required | Whether the question has to be answered when it is shown |
-| Order | The position of the question in the form |
-| Active | Whether the question is shown in the form |
+| Property      | Description                                                                                                          |
+| ------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Text          | The question as shown in the form                                                                                    |
+| Question Type | The kind of answer and its limits → [WW-RSVP-003](#ww-rsvp-003-question-types)                                       |
+| Options       | The predefined answers in a defined order, only for the types single choice and multiple choice                      |
+| Scope         | Whether the question is answered once per guest or once per response                                                 |
+| Asked for     | Whether the question is asked for attending guests, for guests not attending, or for both                            |
+| Condition     | Optionally, the answer of another question the question depends on → [WW-RSVP-004](#ww-rsvp-004-dependent-questions) |
+| Required      | Whether the question has to be answered when it is shown                                                             |
+| Order         | The position of the question in the form                                                                             |
+| Active        | Whether the question is shown in the form                                                                            |
 
 **Display Rules:**
 
@@ -80,13 +80,13 @@ A question has the following properties:
 
 ### WW-RSVP-003: Question Types
 
-| Question Type | Answer | Limits defined by the host |
-|---------------|--------|-------------------------------------|
-| Text | Free text | Optional maximum length |
-| Yes/No | Yes or no | – |
-| Single Choice | Exactly one of the options | – |
-| Multiple Choice | Any number of the options. If the question is required, at least one option | – |
-| Number | A whole number of at least 0 | Optional minimum and maximum |
+| Question Type   | Answer                                                                      | Limits defined by the host   |
+| --------------- | --------------------------------------------------------------------------- | ---------------------------- |
+| Text            | Free text                                                                   | Optional maximum length      |
+| Yes/No          | Yes or no                                                                   | –                            |
+| Single Choice   | Exactly one of the options                                                  | –                            |
+| Multiple Choice | Any number of the options. If the question is required, at least one option | –                            |
+| Number          | A whole number of at least 0                                                | Optional minimum and maximum |
 
 An answer outside the defined limits is rejected with a message stating the limits.
 
@@ -94,7 +94,7 @@ An answer outside the defined limits is rejected with a message stating the limi
 
 ### WW-RSVP-004: Dependent Questions
 
-*Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions), [WW-RSVP-003](#ww-rsvp-003-question-types)*
+_Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions), [WW-RSVP-003](#ww-rsvp-003-question-types)_
 
 A question can depend on the answer of another question. It is then only shown if the other question has a defined
 answer.
@@ -126,8 +126,8 @@ discarded when the response is submitted.
 
 ### WW-RSVP-005: Submitting a Response
 
-*Dependencies: [WW-RSVP-001](#ww-rsvp-001-rsvp-form), [WW-RSVP-007](#ww-rsvp-007-response-deadline),
-[WW-RSVP-008](#ww-rsvp-008-spam-protection)*
+_Dependencies: [WW-RSVP-001](#ww-rsvp-001-rsvp-form), [WW-RSVP-007](#ww-rsvp-007-response-deadline),
+[WW-RSVP-008](#ww-rsvp-008-spam-protection)_
 
 **Validation:** A response can only be submitted if at least one guest is entered, every guest has a name and an
 attendance, all shown required questions are answered and all answers match their question type and limits. Invalid
@@ -157,8 +157,8 @@ that later changes of a question do not change the meaning of existing answers.
 
 ### WW-RSVP-006: Editing a Response
 
-*Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions),
-[WW-RSVP-005](#ww-rsvp-005-submitting-a-response), [WW-RSVP-007](#ww-rsvp-007-response-deadline)*
+_Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions),
+[WW-RSVP-005](#ww-rsvp-005-submitting-a-response), [WW-RSVP-007](#ww-rsvp-007-response-deadline)_
 
 A user who knows the edit link of a response can edit it as long as the event of the response is the current event
 and its response deadline has not passed.
@@ -186,7 +186,7 @@ contacting the hosts via their contact form → [WW-CONTACT-004](contact.md#ww-c
 
 ### WW-RSVP-007: Response Deadline
 
-*Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events)*
+_Dependencies: [WW-HOST-004](host-area.md#ww-host-004-events)_
 
 **Deadline:** Every event has its own response deadline. The hosts can define it as a date →
 [WW-SET-002](settings.md#ww-set-002-host-settings). If no response deadline is defined, the date of the event is the
@@ -220,7 +220,7 @@ As the RSVP form is public, it is protected against automated submissions:
 
 ### WW-RSVP-009: Managing Questions
 
-*Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions), [WW-RSVP-004](#ww-rsvp-004-dependent-questions)*
+_Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions), [WW-RSVP-004](#ww-rsvp-004-dependent-questions)_
 
 The hosts can create, change, reorder, activate and deactivate the questions of the current event in the host area.
 Questions of past events cannot be changed.
@@ -239,7 +239,7 @@ keep their meaning. Changed texts only affect answers given afterwards →
 
 ### WW-RSVP-010: Reviewing Responses
 
-*Dependencies: [WW-RSVP-005](#ww-rsvp-005-submitting-a-response)*
+_Dependencies: [WW-RSVP-005](#ww-rsvp-005-submitting-a-response)_
 
 The hosts can review all responses in the host area.
 
@@ -267,8 +267,8 @@ The previous edit link becomes invalid immediately.
 
 ### WW-RSVP-011: Response Statistics
 
-*Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions),
-[WW-RSVP-010](#ww-rsvp-010-reviewing-responses)*
+_Dependencies: [WW-RSVP-002](#ww-rsvp-002-configurable-questions),
+[WW-RSVP-010](#ww-rsvp-010-reviewing-responses)_
 
 The host area shows statistics of the responses of one event, separated into attending guests and guests not
 attending:

@@ -21,8 +21,7 @@ Which Node.js version is used?
 
 ## Decision Drivers
 
-- The version receives security updates during the whole development time, especially around the wedding in June
-  2027.
+- The version receives security updates during the whole development time, especially around the wedding in June 2027.
 - The version is supported by the Angular CLI.
 - Every contributor and the CI use the same major version.
 - The version is suitable as a default for the template of further projects of the organization.

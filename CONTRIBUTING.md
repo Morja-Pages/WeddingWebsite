@@ -7,18 +7,18 @@ Before contributing, please read the
 [Code of Conduct](https://github.com/MorjaHome/.github/blob/main/CODE_OF_CONDUCT.md) of the `MorjaHome` organization
 and make sure you understand it.
 
-| Table of Contents |
-|:------------------|
-| [Roles](#roles) |
+| Table of Contents                                               |
+| :-------------------------------------------------------------- |
+| [Roles](#roles)                                                 |
 | [Bug Reports and Feature Ideas](#bug-reports-and-feature-ideas) |
-| [Branching](#branching) |
-| [Commit Messages](#commit-messages) |
-| [Pull Requests](#pull-requests) |
-| [Changelog](#changelog) |
-| [Releases](#releases) |
-| [Code Conventions](#code-conventions) |
-| [AI Agents](#ai-agents) |
-| [Dependency Updates](#dependency-updates) |
+| [Branching](#branching)                                         |
+| [Commit Messages](#commit-messages)                             |
+| [Pull Requests](#pull-requests)                                 |
+| [Changelog](#changelog)                                         |
+| [Releases](#releases)                                           |
+| [Code Conventions](#code-conventions)                           |
+| [AI Agents](#ai-agents)                                         |
+| [Dependency Updates](#dependency-updates)                       |
 
 ---
 
@@ -63,16 +63,16 @@ developers of the project for planned work, using the following forms:
 
 We use a branching model based on [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/).
 
-| Branch | Purpose | Created from | Merged into |
-|--------|---------|--------------|-------------|
-| `master` | Released versions only. Every merge is tagged with a version. | – | – |
-| `develop` | Integration branch for the next release. | `master` | – |
-| `feature/*` | New features | `develop` | `develop` |
-| `bugfix/*` | Fixes for bugs that are not yet released | `develop` | `develop` |
-| `docs/*` | Documentation changes | `develop` | `develop` |
-| `chore/*` | Other maintenance tasks | `develop` | `develop` |
-| `release/*` | Preparation of a release | `develop` | `master` **and** `develop` |
-| `hotfix/*` | Urgent fixes for a released version | `master` | `master` **and** `develop` |
+| Branch      | Purpose                                                       | Created from | Merged into                |
+| ----------- | ------------------------------------------------------------- | ------------ | -------------------------- |
+| `master`    | Released versions only. Every merge is tagged with a version. | –            | –                          |
+| `develop`   | Integration branch for the next release.                      | `master`     | –                          |
+| `feature/*` | New features                                                  | `develop`    | `develop`                  |
+| `bugfix/*`  | Fixes for bugs that are not yet released                      | `develop`    | `develop`                  |
+| `docs/*`    | Documentation changes                                         | `develop`    | `develop`                  |
+| `chore/*`   | Other maintenance tasks                                       | `develop`    | `develop`                  |
+| `release/*` | Preparation of a release                                      | `develop`    | `master` **and** `develop` |
+| `hotfix/*`  | Urgent fixes for a released version                           | `master`     | `master` **and** `develop` |
 
 In most cases you will only work with `feature/*`, `bugfix/*`, `docs/*` or `chore/*` branches.
 
@@ -89,6 +89,7 @@ Branches are named after the issue they belong to, in lowercase with hyphens:
 If no issue exists for the branch, the issue number is optional.
 
 Release branches are named after the version they prepare, in lowercase with hyphens:
+
 - `release/<version>`, e.g. `release/1.0.0`
 
 Branches created by AI agents follow their own convention, see [AI Agents](#ai-agents).
@@ -117,17 +118,17 @@ Commit messages follow the [Conventional Commits](https://www.conventionalcommit
   followed by `: ` or ` #` and a value, e.g. `Closes #12` or `Co-Authored-By: Name <mail>`.
   Whitespace in tokens is replaced by `-`, except for `BREAKING CHANGE`.
 
-| Type | Used for |
-|------|----------|
-| `feat` | A new feature |
-| `fix` | A bug fix |
-| `docs` | Documentation only |
-| `style` | Formatting only, without changing the behavior (e.g. whitespace, line breaks, comments) |
-| `refactor` | Code changes that neither fix a bug nor add a feature |
-| `test` | Adding or changing tests |
-| `build` | Build system or dependencies |
-| `ci` | CI configuration |
-| `chore` | Other maintenance tasks |
+| Type       | Used for                                                                                |
+| ---------- | --------------------------------------------------------------------------------------- |
+| `feat`     | A new feature                                                                           |
+| `fix`      | A bug fix                                                                               |
+| `docs`     | Documentation only                                                                      |
+| `style`    | Formatting only, without changing the behavior (e.g. whitespace, line breaks, comments) |
+| `refactor` | Code changes that neither fix a bug nor add a feature                                   |
+| `test`     | Adding or changing tests                                                                |
+| `build`    | Build system or dependencies                                                            |
+| `ci`       | CI configuration                                                                        |
+| `chore`    | Other maintenance tasks                                                                 |
 
 Examples:
 
@@ -156,13 +157,13 @@ As frontend and backend are always released together, changes of the internal AP
 **not** breaking changes. A change is breaking if it requires an action from users or hosts of
 the website or breaks something that was working before, for example:
 
-| Area | Example |
-|------|---------|
-| Public URLs | The format of upload links changes and printed QR codes no longer work |
+| Area          | Example                                                                 |
+| ------------- | ----------------------------------------------------------------------- |
+| Public URLs   | The format of upload links changes and printed QR codes no longer work  |
 | Configuration | An environment variable is renamed or a new mandatory variable is added |
-| Data | A migration requires a manual step or changes or deletes existing data |
-| Features | A feature is removed or behaves fundamentally differently |
-| Operation | A new container or service is required, or a volume changes |
+| Data          | A migration requires a manual step or changes or deletes existing data  |
+| Features      | A feature is removed or behaves fundamentally differently               |
+| Operation     | A new container or service is required, or a volume changes             |
 
 Breaking changes are marked in two ways:
 
@@ -204,6 +205,7 @@ Regenerate and reprint all upload QR codes.
 
                  Closes #12
    ```
+
 4. All automated checks have to pass.
 5. The maintainer reviews the pull request and either merges it or requests changes.
 
@@ -211,21 +213,21 @@ Regenerate and reprint all upload QR codes.
 
 As a pull request is squashed into a single commit, it also has a single type. Cut pull requests as follows:
 
-| Situation | Approach |
-|-----------|----------|
+| Situation                                                                                        | Approach                                                                                                                   |
+| ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
 | A small refactoring or documentation (e.g. a decision record) that is only needed for the change | One pull request with separate commits. The title uses the most significant type (`feat` or `fix` before all other types). |
-| A larger refactoring or a refactoring that affects more than the change | A separate `refactor` pull request that is merged first |
-| Small changes noticed during the work, unrelated to it (e.g. a typo, an outdated sentence) | May be included in the running pull request as separate commits and are listed in its description |
-| Larger changes unrelated to each other | Separate pull requests |
+| A larger refactoring or a refactoring that affects more than the change                          | A separate `refactor` pull request that is merged first                                                                    |
+| Small changes noticed during the work, unrelated to it (e.g. a typo, an outdated sentence)       | May be included in the running pull request as separate commits and are listed in its description                          |
+| Larger changes unrelated to each other                                                           | Separate pull requests                                                                                                     |
 
 The individual commit messages are kept in the body of the squashed commit.
 
 ### Merge Strategy
 
-| Pull request | Strategy | Reason |
-|--------------|----------|--------|
-| `feature/*`, `bugfix/*`, `docs/*`, `chore/*`, `ai/*`, `dependabot/*` → `develop`| **Squash and merge** | One commit per change keeps the history of `develop` clean. |
-| `release/*`, `hotfix/*` → `master` / `develop` | **Merge commit** | Keeps `master` and `develop` in a shared history. Squashing would cause conflicts on every following release. |
+| Pull request                                                                     | Strategy             | Reason                                                                                                        |
+| -------------------------------------------------------------------------------- | -------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `feature/*`, `bugfix/*`, `docs/*`, `chore/*`, `ai/*`, `dependabot/*` → `develop` | **Squash and merge** | One commit per change keeps the history of `develop` clean.                                                   |
+| `release/*`, `hotfix/*` → `master` / `develop`                                   | **Merge commit**     | Keeps `master` and `develop` in a shared history. Squashing would cause conflicts on every following release. |
 
 ---
 
@@ -235,14 +237,14 @@ All notable changes to the last released version are documented in the [Changelo
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and extended by a fixed list marker per category,
 so the type of each entry is also visible in the raw file:
 
-| Category | Marker | Used for |
-|----------|--------|----------|
-| `### Added` | `+` | New features |
-| `### Changed` | `*` | Changes in existing functionality |
-| `### Deprecated` | `*` | Features that will be removed soon |
-| `### Fixed` | `*` | Bug fixes |
-| `### Security` | `*` | Fixed vulnerabilities |
-| `### Removed` | `-` | Removed features |
+| Category         | Marker | Used for                           |
+| ---------------- | ------ | ---------------------------------- |
+| `### Added`      | `+`    | New features                       |
+| `### Changed`    | `*`    | Changes in existing functionality  |
+| `### Deprecated` | `*`    | Features that will be removed soon |
+| `### Fixed`      | `*`    | Bug fixes                          |
+| `### Security`   | `*`    | Fixed vulnerabilities              |
+| `### Removed`    | `-`    | Removed features                   |
 
 New entries are always added to the `## [Unreleased]` section. Empty categories are omitted.
 Entries of [breaking changes](#breaking-changes) are prefixed with `**BREAKING:**`, e.g.
@@ -273,11 +275,11 @@ Releases are planned and executed by the maintainer only. Each release is tracke
 
 Versions follow [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH`.
 
-| Change | Before `1.0.0` | From `1.0.0` on |
-|--------|----------------|-----------------|
-| Breaking change | `MINOR` | `MAJOR` |
-| New feature (`feat`) | `MINOR` | `MINOR` |
-| Bug fix (`fix`) | `PATCH` | `PATCH` |
+| Change               | Before `1.0.0` | From `1.0.0` on |
+| -------------------- | -------------- | --------------- |
+| Breaking change      | `MINOR`        | `MAJOR`         |
+| New feature (`feat`) | `MINOR`        | `MINOR`         |
+| Bug fix (`fix`)      | `PATCH`        | `PATCH`         |
 
 Version `1.0.0` marks the first productive state of the website. Until then, anything may change at any time.
 
