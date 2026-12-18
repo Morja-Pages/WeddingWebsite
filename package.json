@@ -1,0 +1,12 @@
+{
+  "name": "weddingwebsite-tools",
+  "private": true,
+  "description": "Tools that work on the whole repository, see docs/adr/0020-manage-repository-tools-in-root-package.md",
+  "engines": {
+    "node": "^26.0.0"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  }
+}
