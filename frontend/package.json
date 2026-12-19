@@ -6,7 +6,8 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "lint": "ng lint"
   },
   "private": true,
   "engines": {
@@ -29,8 +30,13 @@
     "@angular/build": "^22.3.2",
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.0",
+    "@eslint/js": "^10.0.1",
+    "angular-eslint": "22.8.0",
+    "eslint": "^10.14.0",
+    "eslint-plugin-headers": "^1.3.5",
     "jsdom": "^31.0.0",
     "typescript": "~6.0.2",
+    "typescript-eslint": "8.76.0",
     "vitest": "^5.0.0"
   },
   "allowScripts": {
